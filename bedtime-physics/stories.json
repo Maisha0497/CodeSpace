@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-28 12:22 UTC",
+  "updated": "2026-11-28 18:20 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Nonlinear optical lattice boosts spatial coherence by concentrating light in a single mode",
-      "link": "https://phys.org/news/2026-11-nonlinear-optical-lattice-boosts-spatial.html",
-      "desc": "Light waves can have varying degrees of coherence, which means that the consistency of the relationship between their phases across space or time can differ. Reliable methods to enhance the coherence of light could pave the way for the development of high-quality lasers and scientific instruments.",
-      "date": "Nov 27, 2026",
-      "published_utc": "2026-11-27 12:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-nonlinear-optical-la.jpg"
+      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+      "link": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+      "desc": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its…",
+      "date": "Nov 28, 2026",
+      "published_utc": "2026-11-28 18:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/symmetry-shortcut-narr.jpg"
     },
     {
       "topic": "Physics",
@@ -31,6 +31,16 @@
       "date": "Nov 27, 2026",
       "published_utc": "2026-11-27 18:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/atlas-finds-hints-of-t.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Why squeezing a rock can pull it apart",
+      "link": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+      "desc": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.",
+      "date": "Nov 28, 2026",
+      "published_utc": "2026-11-28 12:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/squeezing-brittle-mate.jpg"
     }
   ]
 }
