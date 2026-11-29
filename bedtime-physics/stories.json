@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29 12:23 UTC",
+  "updated": "2026-11-29 18:20 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-      "link": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
-      "desc": "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its…",
-      "date": "Nov 28, 2026",
-      "published_utc": "2026-11-28 18:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/symmetry-shortcut-narr.jpg"
+      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+      "link": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+      "desc": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the…",
+      "date": "Nov 29, 2026",
+      "published_utc": "2026-11-29 13:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/proposed-experiment-wi.jpg"
     },
     {
       "topic": "Physics",
@@ -23,14 +23,14 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-experiment-shows-h.jpg"
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Why squeezing a rock can pull it apart",
-      "link": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
-      "desc": "When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.",
-      "date": "Nov 28, 2026",
-      "published_utc": "2026-11-28 12:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/squeezing-brittle-mate.jpg"
+      "topic": "Quantum",
+      "source": "ScienceDaily Quantum",
+      "title": "Black hole collisions may obey a surprisingly simple law of nature",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+      "desc": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting…",
+      "date": "Nov 29, 2026",
+      "published_utc": "2026-11-29 11:03 UTC",
+      "image": ""
     }
   ]
 }
