@@ -1,17 +1,7 @@
 {
-  "updated": "2026-11-30 12:26 UTC",
+  "updated": "2026-11-30 18:24 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-      "link": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-      "desc": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the…",
-      "date": "Nov 29, 2026",
-      "published_utc": "2026-11-29 13:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/proposed-experiment-wi.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -21,6 +11,36 @@
       "date": "Nov 29, 2026",
       "published_utc": "2026-11-29 20:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "'Electron Tesla valve' shows how electrons can flow like a fluid",
+      "link": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+      "desc": "Inspired by a groundbreaking fluid valve designed by Nikola Tesla over a century ago, physicists in Russia have found compelling evidence that electrons can flow collectively, just like a viscous fluid.",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 17:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/electron-tesla-valve-s.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A black hole's singularity may lie forever out of reach for certain quantum probes",
+      "link": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+      "desc": "At the center of a black hole lives an infinitely dense point, called a singularity, that contains all of the mass that black hole has \"consumed.\" However, physicists do not yet know whether that point is a real physical object or whether our current knowledge of physics is incomplete.",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 18:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/black-hole-1.jpg"
+    },
+    {
+      "topic": "Math/Physics",
+      "source": "Quanta Magazine",
+      "title": "Does Behavior Emerge From Beyond the Physical World?",
+      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "desc": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 15:14 UTC",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp"
     },
     {
       "topic": "Physics",
