@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 06:38 UTC",
+  "updated": "2026-11-30 12:26 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -13,16 +13,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/proposed-experiment-wi.jpg"
     },
     {
-      "topic": "Quantum",
-      "source": "ScienceDaily Quantum",
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "desc": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting…",
-      "date": "Nov 29, 2026",
-      "published_utc": "2026-11-29 11:03 UTC",
-      "image": ""
-    },
-    {
       "topic": "Physics",
       "source": "Phys.org Physics",
       "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
@@ -31,6 +21,16 @@
       "date": "Nov 29, 2026",
       "published_utc": "2026-11-29 20:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Why ice is so slippery—just a millimeter of sliding can make it slicker",
+      "link": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+      "desc": "Walking on ice is notoriously difficult, as our feet tend to slip and this increases the risk of accidents. Many scientists have tried to understand why ice is so slippery, often proposing different theory-based explanations.",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 12:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sliding-warms-the-surf.jpg"
     }
   ]
 }
