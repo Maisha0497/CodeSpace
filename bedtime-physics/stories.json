@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 18:20 UTC",
+  "updated": "2026-11-30 00:42 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -13,16 +13,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/proposed-experiment-wi.jpg"
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
-      "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
-      "desc": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
-      "date": "Nov 28, 2026",
-      "published_utc": "2026-11-28 20:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-experiment-shows-h.jpg"
-    },
-    {
       "topic": "Quantum",
       "source": "ScienceDaily Quantum",
       "title": "Black hole collisions may obey a surprisingly simple law of nature",
@@ -31,6 +21,16 @@
       "date": "Nov 29, 2026",
       "published_utc": "2026-11-29 11:03 UTC",
       "image": ""
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "desc": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in…",
+      "date": "Nov 29, 2026",
+      "published_utc": "2026-11-29 20:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg"
     }
   ]
 }
