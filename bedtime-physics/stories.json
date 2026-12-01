@@ -1,16 +1,56 @@
 {
-  "updated": "2026-11-30 18:24 UTC",
+  "updated": "2026-12-01 00:54 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-      "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-      "desc": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in…",
-      "date": "Nov 29, 2026",
-      "published_utc": "2026-11-29 20:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg"
+      "title": "Highly sensitive optical sensor boosts detection performance by reducing 'dark current'",
+      "link": "https://phys.org/news/2026-11-highly-sensitive-optical-sensor-boosts.html",
+      "desc": "A research team led by Professor Seo-Jin Ko of the Department of Energy Science and Engineering at DGIST, in collaboration with a team led by Professor Han Young Woo of the Department of Chemistry at Korea University and other researchers, has developed a highly sensitive organic photodetector that…",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 21:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/highly-sensitive-optic.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Flashing hologram demonstrates a new type of optical meta-atom",
+      "link": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
+      "desc": "Researchers have demonstrated a new type of optical meta-atom for visible light that can be switched on and off electrically. The technology was demonstrated with a hologram of a flashing star. According to the Linköping University researchers behind the study, published in Nature Communications,…",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/flashing-hologram-demo.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "One microcomb does the work of two in picometer-precision distance measurements",
+      "link": "https://phys.org/news/2026-11-microcomb-picometer-precision-distance.html",
+      "desc": "Dissipative Kerr solitons in optical microresonators have revolutionized frequency comb technology, enabling chip-scale integration of spectrometers, optical frequency synthesizers, optical clocks and lidar systems. However, integrated solitons have traditionally lacked agile control of comb…",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 21:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/optically-timing-engin.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Team reports first direct measurement of shortest-ever high-energy X-ray pulses",
+      "link": "https://phys.org/news/2026-11-team-shortest-high-energy-ray.html",
+      "desc": "Researchers at the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory developed a new \"stopwatch\" that clocks extremely fast, high-energy X-ray pulses. The new tool is the first to provide direct measurements of the fast, high-energy, or \"hard,\" X-ray pulses generated at an…",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 21:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-glowing-dots-suspe.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Modeling raindrops of all sizes—a quantum computing approach",
+      "link": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
+      "desc": "Kazumasa Ueno and Hiroaki Miura from the University of Tokyo have developed a quantum computing approach to modeling rain droplet formation that achieves the same level of accuracy as conventional classical methods with lower computational costs. This proof-of-concept study may help reduce the…",
+      "date": "Nov 30, 2026",
+      "published_utc": "2026-11-30 23:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/modeling-raindrops-of.jpg"
     },
     {
       "topic": "Physics",
@@ -45,12 +85,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Why ice is so slippery—just a millimeter of sliding can make it slicker",
-      "link": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
-      "desc": "Walking on ice is notoriously difficult, as our feet tend to slip and this increases the risk of accidents. Many scientists have tried to understand why ice is so slippery, often proposing different theory-based explanations.",
+      "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+      "link": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
+      "desc": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this in the simplest theory in which curvature and matter are multiplied together. In…",
       "date": "Nov 30, 2026",
-      "published_utc": "2026-11-30 12:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sliding-warms-the-surf.jpg"
+      "published_utc": "2026-11-30 22:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/no-smooth-fluid-with-o.jpg"
     }
   ]
 }
