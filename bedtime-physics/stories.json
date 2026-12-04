@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-04 07:56 UTC",
+  "updated": "2026-12-04 20:52 UTC",
   "fresh_window_hours": 24,
   "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
+      "link": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
+      "desc": "Scientists at Los Alamos National Laboratory have demonstrated a new way to move energetic \"hot\" electrons over remarkably long distances through films of semiconductor quantum dots. By incorporating magnetic manganese ions into the quantum dots, the researchers activated an ultrafast spin-exchange…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 18:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/magnetic-dopants-help-1.jpg"
+    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -11,6 +21,56 @@
       "date": "Dec 03, 2026",
       "published_utc": "2026-12-03 21:20 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microscopy-in-extreme.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Rewriting the rules on how a spin glass can form",
+      "link": "https://phys.org/news/2026-12-rewriting-glass.html",
+      "desc": "Spin glasses are among the most mysterious and least understood magnetic phases of matter. In conventional magnets, tiny magnetic moments, or spins, settle into an orderly arrangement below a certain temperature. However, in spin glasses, spins that have frustrated interactions \"freeze\" into a…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rewriting-the-rules-on.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+      "link": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+      "desc": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 14:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/room-temperature-spook.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Physicists create supersolid crystals from strongly interacting excitons",
+      "link": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+      "desc": "In contrast with liquids, solid materials generally retain their shape. At the quantum level, however, some materials can combine properties of solids and liquids, exhibiting unusual states of matter. Supersolids are materials that combine an ordered arrangement of particles with superfluid…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 12:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-create-supe.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Random thermal fluctuations can enhance superconductivity, theoretical study finds",
+      "link": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
+      "desc": "Random thermal fluctuations—the disorderly motion of atoms and molecules—do not necessarily disrupt an ordered quantum state such as superconductivity and may even enhance it. Researchers at Heidelberg University and ETH Zurich (Switzerland) have demonstrated this in a theoretical study published…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 08:13 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/theoretical-study-rand.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
+      "link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+      "desc": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have done this with some types of waves before, like sound waves and microwaves, but…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 17:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-observe-the.jpg"
     },
     {
       "topic": "Physics",
@@ -31,66 +91,6 @@
       "date": "Dec 03, 2026",
       "published_utc": "2026-12-03 21:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/element-mixing-opens-n.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "With new microscopy method, scientists can observe processes in high resolution without electron beam damage",
-      "link": "https://phys.org/news/2026-12-microscopy-method-scientists-high-resolution.html",
-      "desc": "An international team led by researchers at the University of Vienna and Leiden University has demonstrated a new way to observe the nanoscale world. Optical Near-field Electron Microscopy (ONEM) uses light to probe samples and electrons to form images.",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 22:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-microscopy-method.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Physicists transfer the angular momentum of light to a superconductor",
-      "link": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html",
-      "desc": "Beams of light with a twisting wave pattern can carry orbital angular momentum, a property linked to a physical system's rotational motion. This property could potentially influence matter and alter its underlying characteristics.",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 11:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-transfer-th.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Tiny optical device brings hidden details in human cells into focus by using a metasurface to manipulate light",
-      "link": "https://phys.org/news/2026-12-tiny-optical-device-hidden-human.html",
-      "desc": "Researchers from the ARC Centre of Excellence for Transformative Meta-Optical Systems (TMOS) at the University of Melbourne, working with colleagues at the Peter MacCallum Cancer Center, have developed an ultrathin optical device that reveals the structure of biological cells, opening new…",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 13:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-optical-device-br-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Turning chaos into order: A new route to self-assembling smart materials",
-      "link": "https://phys.org/news/2026-12-chaos-route-smart-materials.html",
-      "desc": "Researchers from Koç University and the University of Edinburgh have discovered that chaotic fluid motion, rather than simply disrupting structures, can drive soft particles to spontaneously assemble into stable, densely packed clusters. Published in Nature Communications, the study identifies a…",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-chaos-into-ord-2.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Breaking the intensity barrier for heavy-ion beams",
-      "link": "https://phys.org/news/2026-12-intensity-barrier-heavy-ion.html",
-      "desc": "One of the biggest challenges in building a heavy-ion accelerator is that ions of heavy atoms are packed with positive charges. They're the nuclei of atoms—just protons and neutrons—with all their negatively charged electrons stripped away. Without the electrons, those positively charged ions want…",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 21:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/madhawa-horana-gamage.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Researchers develop high-gain tunable single-frequency laser amplifier",
-      "link": "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html",
-      "desc": "A research team led by professor Zhang Tianshu at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences has developed a single-frequency cascaded fiber–Innoslab hybrid laser amplification system. The system amplifies a 13 mW seed laser to an average output power of 40 W at a…",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 15:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-hi-5.jpg"
     }
   ]
 }
