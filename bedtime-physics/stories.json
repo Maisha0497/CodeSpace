@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 20:52 UTC",
+  "updated": "2026-12-05 07:49 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -11,16 +11,6 @@
       "date": "Dec 04, 2026",
       "published_utc": "2026-12-04 18:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/magnetic-dopants-help-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Microscopy in extreme conditions reveals hidden quantum edge channels in a layered crystal",
-      "link": "https://phys.org/news/2026-12-microscopy-extreme-conditions-reveals-hidden.html",
-      "desc": "Scientists at the U.S. Department of Energy (DOE) Ames National Laboratory have expanded their ability to explore and understand materials that are of interest for potential spintronics and quantum computing applications. Using a custom microscope they developed, the scientists visualized…",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 21:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microscopy-in-extreme.jpg"
     },
     {
       "topic": "Physics",
@@ -75,22 +65,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Researchers engineer giant atom that reshapes how light and matter interact",
-      "link": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
-      "desc": "Researchers at EPFL have demonstrated the first \"giant atom\" in a controlled light environment, opening new possibilities for quantum simulation, quantum communication and the study of complex light-matter interactions.",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 21:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/false-colored-optical.jpg"
+      "title": "Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials",
+      "link": "https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html",
+      "desc": "Ultrashort, intense pulses of extreme-ultraviolet light could enable exceptionally precise, direct machining of material surfaces. A team of physicists from research institutions in Poland, Germany and Japan has demonstrated the potential of this innovative laser-based technique for industrial…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microcraters-created-b.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism",
-      "link": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
-      "desc": "Scientists at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) have discovered a chemical strategy that could expand the search for new materials by making previously inaccessible structures possible.",
-      "date": "Dec 03, 2026",
-      "published_utc": "2026-12-03 21:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/element-mixing-opens-n.jpg"
+      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+      "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+      "desc": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances.",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-overcome-k.jpg"
+    },
+    {
+      "topic": "Math/Physics",
+      "source": "Quanta Magazine",
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "desc": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 15:16 UTC",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp"
     }
   ]
 }
