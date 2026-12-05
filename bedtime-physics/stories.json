@@ -1,67 +1,7 @@
 {
-  "updated": "2026-12-05 07:49 UTC",
+  "updated": "2026-12-05 20:31 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
-      "link": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
-      "desc": "Scientists at Los Alamos National Laboratory have demonstrated a new way to move energetic \"hot\" electrons over remarkably long distances through films of semiconductor quantum dots. By incorporating magnetic manganese ions into the quantum dots, the researchers activated an ultrafast spin-exchange…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 18:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/magnetic-dopants-help-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Rewriting the rules on how a spin glass can form",
-      "link": "https://phys.org/news/2026-12-rewriting-glass.html",
-      "desc": "Spin glasses are among the most mysterious and least understood magnetic phases of matter. In conventional magnets, tiny magnetic moments, or spins, settle into an orderly arrangement below a certain temperature. However, in spin glasses, spins that have frustrated interactions \"freeze\" into a…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rewriting-the-rules-on.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
-      "link": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
-      "desc": "Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as \"spooky action at a distance\" by Albert Einstein. Measuring one particle reveals information about the other, no…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 14:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/room-temperature-spook.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Physicists create supersolid crystals from strongly interacting excitons",
-      "link": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
-      "desc": "In contrast with liquids, solid materials generally retain their shape. At the quantum level, however, some materials can combine properties of solids and liquids, exhibiting unusual states of matter. Supersolids are materials that combine an ordered arrangement of particles with superfluid…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 12:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-create-supe.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Random thermal fluctuations can enhance superconductivity, theoretical study finds",
-      "link": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
-      "desc": "Random thermal fluctuations—the disorderly motion of atoms and molecules—do not necessarily disrupt an ordered quantum state such as superconductivity and may even enhance it. Researchers at Heidelberg University and ETH Zurich (Switzerland) have demonstrated this in a theoretical study published…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 08:13 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/theoretical-study-rand.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-      "link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-      "desc": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have done this with some types of waves before, like sound waves and microwaves, but…",
-      "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 17:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-observe-the.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -75,22 +15,42 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
-      "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
-      "desc": "Griffith University researchers have demonstrated a new way to boost quantum communication signals that could help overcome one of the biggest barriers to future quantum networks: signal loss over long distances.",
+      "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+      "link": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+      "desc": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow individual molecules in motion, Keesiang Lim and Richard W. Wong observed how two…",
       "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-overcome-k.jpg"
+      "published_utc": "2026-12-04 22:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-speed-atomic-forc.jpg"
     },
     {
-      "topic": "Math/Physics",
-      "source": "Quanta Magazine",
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "desc": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+      "link": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+      "desc": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within nanocrystals to help convert near-infrared (NIR) light into visible light. The…",
       "date": "Dec 04, 2026",
-      "published_utc": "2026-12-04 15:16 UTC",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/ColdResistance-crOlgaAleksandrova-Default.webp"
+      "published_utc": "2026-12-04 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-harness-ma.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Record-length nanopores hold molecules longer for improved detection",
+      "link": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+      "desc": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 21:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-length-nanopore.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Flexible motion of bacteriophage tail fibers modulates infection",
+      "link": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+      "desc": "Bacteriophages, which selectively infect bacteria, are attracting increasing interest as a promising therapeutic approach to overcome multidrug-resistant bacterial pathogens. As part of an international collaboration, a research team led by associate professor Hiroki Konno and Soma Yamamoto (a…",
+      "date": "Dec 04, 2026",
+      "published_utc": "2026-12-04 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/flexible-motion-of-bac.jpg"
     }
   ]
 }
