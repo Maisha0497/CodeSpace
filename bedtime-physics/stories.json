@@ -1,5 +1,16 @@
 {
-  "updated": "2026-12-06 07:36 UTC",
+  "updated": "2026-12-06 20:32 UTC",
   "fresh_window_hours": 24,
-  "stories": []
+  "stories": [
+    {
+      "topic": "Quantum",
+      "source": "ScienceDaily Quantum",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "desc": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the…",
+      "date": "Dec 06, 2026",
+      "published_utc": "2026-12-06 07:34 UTC",
+      "image": ""
+    }
+  ]
 }
