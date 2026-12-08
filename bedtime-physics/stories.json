@@ -1,5 +1,96 @@
 {
-  "updated": "2026-12-07 08:15 UTC",
+  "updated": "2026-12-08 02:01 UTC",
   "fresh_window_hours": 24,
-  "stories": []
+  "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Magnetic fields could expose a hidden phase in quantum spin liquids",
+      "link": "https://phys.org/news/2026-12-magnetic-fields-expose-hidden-phase.html",
+      "desc": "Physicists at The University of Hong Kong (HKU) have predicted how a magnetic field could reveal hidden behavior in a quantum spin liquid. Large-scale computer simulations have uncovered a state called the chiral flux phase and distinctive magnetic signals that could help experimentalists identify…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/magnetic-fingerprints.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Team builds ultrafast 'stopwatch' for particle detectors",
+      "link": "https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html",
+      "desc": "Knowing the when and where of subatomic particle interactions inside a detector is essential for physicists to understand exactly what happened and what kind of particles were involved, and to tell one signal from another. Future high-energy physics experiments will require detectors that can track…",
+      "date": "Dec 08, 2026",
+      "published_utc": "2026-12-08 01:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fermilab-led-team-buil.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A twist in magnetism: Möbius bands open new possibilities for 3D data storage",
+      "link": "https://phys.org/news/2026-12-magnetism-mbius-bands-possibilities-3d.html",
+      "desc": "As society generates ever-increasing amounts of digital information, especially in the age of artificial intelligence, scientists are looking for new ways to store more data in smaller spaces. While conventional magnetic storage technologies largely rely on flat surfaces, moving into three…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 14:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-twist-in-magnetism-m.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Trapped-ion detector mimics the time-like Unruh effect",
+      "link": "https://phys.org/news/2026-12-ion-detector-mimics-unruh-effect.html",
+      "desc": "First described by Canadian physicist William Unruh in 1976, the Unruh effect is a fascinating prediction that comes from applying the theory of relativity to quantum mechanics. In its standard form, it predicts that a detector accelerating through empty space should sense its surroundings as a…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 11:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/trapped-ion-detector-m.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Turbo for molecular imaging of tissues: Plasma beams speed sample prep",
+      "link": "https://phys.org/news/2026-12-turbo-molecular-imaging-tissues-plasma.html",
+      "desc": "Cryo-electron tomography (cryo-ET) is a powerful technique that lets scientists watch proteins and other molecular machines at work inside cells and tissues. The method keeps getting better, allowing researchers to study ever larger and more complex samples, such as muscle tissue. But there's a…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 18:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turbo-for-molecular-im.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Physicists 'squeeze' the largest object yet into a near-quantum state",
+      "link": "https://phys.org/news/2026-12-physicists-largest-quantum-state.html",
+      "desc": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two? And at what point is an object more…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 10:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/1-quantummecha.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
+      "link": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
+      "desc": "Nanomaterials, such as cellulose nanocrystals, combine the renewability of plants with extraordinary strength, stiffness and light weight. Derived from biomass like wood, bamboo and crop stalks, they offer a sustainable, biodegradable alternative to today's plastics. However, current production…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 23:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanocrystals-direct-fr-1.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Researcher explores the physics of electrified gases",
+      "link": "https://phys.org/news/2026-12-explores-physics-electrified-gases.html",
+      "desc": "Carmen Guerra-Garcia, SM '11, Ph.D. '15, makes lightning in a tunnel. Her laboratory is next door to MIT's Wright Brothers Wind Tunnel, where she and her students generate electrical discharges in winds of 100 miles per hour (160 kilometers per hour) to study how the simulated lightning channel…",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 17:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researcher-explores-th-1.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "This AI system could speed up medicine, energy and security research",
+      "link": "https://phys.org/news/2026-12-ai-medicine-energy.html",
+      "desc": "Watching the heart and lungs at work, developing new cancer treatments, detecting traces of explosives and keeping a rover trekking on Mars are a few applications of rare isotope research.",
+      "date": "Dec 07, 2026",
+      "published_utc": "2026-12-07 21:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/this-ai-system-could-s.jpg"
+    }
+  ]
 }
