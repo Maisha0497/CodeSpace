@@ -1,96 +1,36 @@
 {
-  "updated": "2026-12-08 18:29 UTC",
+  "updated": "2026-12-09 11:26 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Team builds ultrafast 'stopwatch' for particle detectors",
-      "link": "https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html",
-      "desc": "Knowing the when and where of subatomic particle interactions inside a detector is essential for physicists to understand exactly what happened and what kind of particles were involved, and to tell one signal from another. Future high-energy physics experiments will require detectors that can track…",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 01:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fermilab-led-team-buil.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Laser experiments reveal uneven ion heating as a space-like shock forms in plasma",
-      "link": "https://phys.org/news/2026-12-laser-reveal-uneven-ion-space.html",
-      "desc": "A collaborative research group led by Professor Ryo Yamazaki of the Department of Physical Sciences, Faculty of Science and Engineering, Aoyama Gakuin University, used high-power lasers to investigate the formation of supercritical magnetized collisionless shocks in space plasmas. The group…",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 18:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/laser-experiments-reve.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Single laser enables a three-user quantum network on a 79-mile fiber loop",
-      "link": "https://phys.org/news/2026-12-laser-enables-user-quantum-network.html",
-      "desc": "Researchers have demonstrated a three-user quantum key distribution (QKD) network spanning 127 km (79 miles) of optical fiber without the need for complex stabilization techniques used in earlier systems. The advance simplifies the technology needed to build practical, long-distance quantum…",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 17:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-demonstrat-15.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "ATLAS strengthens the case for the origin of mass",
-      "link": "https://phys.org/news/2026-12-atlas-case-mass.html",
-      "desc": "The ATLAS Collaboration reports the most precise measurement to date of the rare Higgs boson decay into two muons. This result, obtained using the full dataset collected since 2015, including data from 2026, provides stronger evidence than ever of how the Higgs boson interacts with lighter…",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 18:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/atlas-strengthens-the.jpg"
-    },
-    {
       "topic": "Quantum",
       "source": "ScienceDaily Quantum",
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-      "desc": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a…",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 00:42 UTC",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "desc": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 02:50 UTC",
       "image": ""
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "New catalyst could make hydrogen fuel cells more powerful and affordable",
-      "link": "https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html",
-      "desc": "Gasoline engines convert only 20% to 30% of their fuel's energy to useful power and also add carbon monoxide to the atmosphere. The rest of the fuel's energy is lost as heat.",
+      "topic": "Geoscience",
+      "source": "Eos",
+      "title": "U.S. Rail System Will Need to Adapt as Heat Waves Increase",
+      "link": "https://eos.org/articles/u-s-rail-system-will-need-to-adapt-as-heat-waves-increase",
+      "desc": "Finding a balance between safety and efficiency could mean revisiting processes for dealing with heat along railways, new research indicates.",
       "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 09:47 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-catalyst-could-mak.jpg"
+      "published_utc": "2026-12-08 14:06 UTC",
+      "image": "https://eos.org/wp-content/uploads/2026/12/california-zephyr-train-1024x576.jpg"
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals",
-      "link": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
-      "desc": "Nanomaterials, such as cellulose nanocrystals, combine the renewability of plants with extraordinary strength, stiffness and light weight. Derived from biomass like wood, bamboo and crop stalks, they offer a sustainable, biodegradable alternative to today's plastics. However, current production…",
-      "date": "Dec 07, 2026",
-      "published_utc": "2026-12-07 23:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanocrystals-direct-fr-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Mother-of-pearl gives colorful clues to its origin",
-      "link": "https://phys.org/news/2026-12-mother-pearl-clues.html",
-      "desc": "Mother-of-pearl, also known as nacre, has been used to decorate furniture, jewelry, lacquered items and sacred objects around the world for thousands of years. Researchers at the University Museum of the University of Tokyo have developed an affordable technique combining a light-detecting device,…",
+      "topic": "Geoscience",
+      "source": "Eos",
+      "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
+      "link": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "desc": "This year’s report on changes to the warming Arctic reveals concerning new records related to ice loss, tundra greenness, and ocean acidification.",
       "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 13:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mother-of-pearl-gives.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "This AI system could speed up medicine, energy and security research",
-      "link": "https://phys.org/news/2026-12-ai-medicine-energy.html",
-      "desc": "Watching the heart and lungs at work, developing new cancer treatments, detecting traces of explosives and keeping a rover trekking on Mars are a few applications of rare isotope research.",
-      "date": "Dec 07, 2026",
-      "published_utc": "2026-12-07 21:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/this-ai-system-could-s.jpg"
+      "published_utc": "2026-12-08 19:00 UTC",
+      "image": "https://eos.org/wp-content/uploads/2026/12/icebergs-high-arctic-1024x576.jpg"
     }
   ]
 }
