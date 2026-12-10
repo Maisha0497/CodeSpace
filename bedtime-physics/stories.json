@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-10 03:03 UTC",
+  "updated": "2026-12-10 22:47 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Quantum entanglement between free electrons and photons generated for the first time",
-      "link": "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html",
-      "desc": "Photons are the elementary particles of light, whether it comes from the sun, a lamp or a screen. Electrons are among the fundamental building blocks of matter. They enable chemical bonds, carry electric current and can generate light by emitting photons. How these two ubiquitous particles interact…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 18:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-the-ex-1.jpg"
+      "title": "The surface qubit: New quantum sensor gets closer to its targets",
+      "link": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+      "desc": "Quantum sensors can detect tiny magnetic fields, individual molecules and the spins of atoms and electrons. To work best, though, they need to get close to what they're measuring, and most of today's sensors are stuck inside the crystals that make them work.",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 22:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/big-step-forward-for-q.jpg"
     },
     {
       "topic": "Physics",
@@ -25,42 +25,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
-      "link": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
-      "desc": "Quantum communication technologies require light sources capable of emitting single particles of light, known as photons, exactly where they are needed. Conventional light sources, such as incandescent bulbs, LEDs and lasers, emit vast numbers of photons simultaneously, making it essential to…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 21:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-step-towards-quant.jpg"
+      "title": "New drone-based electromagnetic system detects hidden landslide hazards",
+      "link": "https://phys.org/news/2026-12-drone-based-electromagnetic-hidden-landslide.html",
+      "desc": "A research team led by Professor Huang Ling at the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS) has developed a fully airborne, UAV-based transient electromagnetic (TEM) system, with both the transmitter and receiver carried on board. The technology,…",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 20:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-drone-based-electr.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Unlocking a decade of data from fusion energy experiments with machine learning",
-      "link": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
-      "desc": "A new machine learning system for fusion energy research significantly speeds up the analysis of important plasma measurements that could hold the key to moving fusion from an experimental stage to devices that can generate electricity for the power grid. The machine learning system, which analyzes…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 22:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/unlocking-a-decade-of.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "X-rays reveal alternating electron patterns in an altermagnet for the first time",
-      "link": "https://phys.org/news/2026-12-rays-reveal-alternating-electron-patterns.html",
-      "desc": "Magnets are traditionally classified into two categories based on how their magnetic moments align: ferromagnets and antiferromagnets. However, a newer class of materials, altermagnets, is challenging this conventional picture. Altermagnets combine features of both types of magnets and have unusual…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/direct-observation-of-1.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "ScienceDaily Quantum",
-      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "desc": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 12:04 UTC",
-      "image": ""
+      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
+      "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
+      "desc": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places.",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 11:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-time-is-ripe-for-a.jpg"
     },
     {
       "topic": "Physics",
@@ -75,22 +55,42 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Generative AI decodes structural fingerprints in quantum materials",
-      "link": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
-      "desc": "How microscopic structure governs material properties is a central question in condensed matter physics. But uncovering that structure can be challenging when measurements are limited or noisy. Researchers at Tohoku University and collaborating institutions have developed a generative artificial…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 15:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/generative-ai-decodes.jpg"
+      "title": "A common chemical mechanism helps explain why all living things give off heat",
+      "link": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
+      "desc": "All living things—whether humans, other animals, plants or bacteria—use a surprisingly large portion of their food to generate heat. In biophysical terms, that may seem inefficient at first glance: Heat is \"wasted\" energy that one does not get back. And unlike human beings, most organisms do not…",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 21:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/why-life-is-hot.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Tracking ultrafast electrons with light and table salt",
-      "link": "https://phys.org/news/2026-12-tracking-ultrafast-electrons-table-salt.html",
-      "desc": "Water is the medium of life. Much of chemistry and almost all biochemistry take place in an aqueous solution. In many chemical and biological reactions, electrons are the first to move right at the beginning: whether it is light that excites a molecule, charge that is transferred from one molecule…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 19:50 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-an-att.jpg"
+      "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
+      "link": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
+      "desc": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions.",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 14:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/weak-magnetic-fields-t.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Silicon-related semiconductor shows unusual quantum effects",
+      "link": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
+      "desc": "Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively easily into CMOS processes because of their similar chemical properties and crystal structures. Germanium, for example, has a long history in semiconductor…",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 21:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/silicon-related-semico.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Mosaic nanoparticle vaccines show broad protection against coronaviruses",
+      "link": "https://phys.org/news/2026-12-mosaic-nanoparticle-vaccines-broad-coronaviruses.html",
+      "desc": "A research team has designed mosaic protein nanoparticle (NP) vaccines to elicit plasma antibody responses to coronaviruses. A vigorous immune response was seen in laboratory testing of these vaccines designed to guard against strains of the virus that causes COVID and also fend off their genetic…",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/coronavirus-1.jpg"
     }
   ]
 }
