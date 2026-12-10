@@ -1,36 +1,96 @@
 {
-  "updated": "2026-12-09 11:26 UTC",
+  "updated": "2026-12-10 03:03 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Quantum entanglement between free electrons and photons generated for the first time",
+      "link": "https://phys.org/news/2026-12-quantum-entanglement-free-electrons-photons.html",
+      "desc": "Photons are the elementary particles of light, whether it comes from the sun, a lamp or a screen. Electrons are among the fundamental building blocks of matter. They enable chemical bonds, carry electric current and can generate light by emitting photons. How these two ubiquitous particles interact…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 18:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-the-ex-1.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Stacked nanosheets produce laser-like emission at ultralow power",
+      "link": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
+      "desc": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet. The researchers showed that this…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ucla-scientists-turn-a.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "NIR single-photon sources created at preselected locations mark a new step toward quantum communication",
+      "link": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
+      "desc": "Quantum communication technologies require light sources capable of emitting single particles of light, known as photons, exactly where they are needed. Conventional light sources, such as incandescent bulbs, LEDs and lasers, emit vast numbers of photons simultaneously, making it essential to…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 21:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-step-towards-quant.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Unlocking a decade of data from fusion energy experiments with machine learning",
+      "link": "https://phys.org/news/2026-12-decade-fusion-energy-machine.html",
+      "desc": "A new machine learning system for fusion energy research significantly speeds up the analysis of important plasma measurements that could hold the key to moving fusion from an experimental stage to devices that can generate electricity for the power grid. The machine learning system, which analyzes…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 22:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/unlocking-a-decade-of.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "X-rays reveal alternating electron patterns in an altermagnet for the first time",
+      "link": "https://phys.org/news/2026-12-rays-reveal-alternating-electron-patterns.html",
+      "desc": "Magnets are traditionally classified into two categories based on how their magnetic moments align: ferromagnets and antiferromagnets. However, a newer class of materials, altermagnets, is challenging this conventional picture. Altermagnets combine features of both types of magnets and have unusual…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/direct-observation-of-1.jpg"
+    },
+    {
       "topic": "Quantum",
       "source": "ScienceDaily Quantum",
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "desc": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos…",
+      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "desc": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more…",
       "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 02:50 UTC",
+      "published_utc": "2026-12-09 12:04 UTC",
       "image": ""
     },
     {
-      "topic": "Geoscience",
-      "source": "Eos",
-      "title": "U.S. Rail System Will Need to Adapt as Heat Waves Increase",
-      "link": "https://eos.org/articles/u-s-rail-system-will-need-to-adapt-as-heat-waves-increase",
-      "desc": "Finding a balance between safety and efficiency could mean revisiting processes for dealing with heat along railways, new research indicates.",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 14:06 UTC",
-      "image": "https://eos.org/wp-content/uploads/2026/12/california-zephyr-train-1024x576.jpg"
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "New transfer method brings graphene electronics closer to large-scale manufacturing",
+      "link": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html",
+      "desc": "Graphene has long been regarded as a promising material for the electronics and quantum technologies of the future. However, one major obstacle has been the production of larger areas of graphene that meet the required quality standards and can be transferred to electronic components. Now,…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 23:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-approach-overcomes.jpg"
     },
     {
-      "topic": "Geoscience",
-      "source": "Eos",
-      "title": "The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones",
-      "link": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
-      "desc": "This year’s report on changes to the warming Arctic reveals concerning new records related to ice loss, tundra greenness, and ocean acidification.",
-      "date": "Dec 08, 2026",
-      "published_utc": "2026-12-08 19:00 UTC",
-      "image": "https://eos.org/wp-content/uploads/2026/12/icebergs-high-arctic-1024x576.jpg"
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Generative AI decodes structural fingerprints in quantum materials",
+      "link": "https://phys.org/news/2026-12-generative-ai-decodes-fingerprints-quantum.html",
+      "desc": "How microscopic structure governs material properties is a central question in condensed matter physics. But uncovering that structure can be challenging when measurements are limited or noisy. Researchers at Tohoku University and collaborating institutions have developed a generative artificial…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/generative-ai-decodes.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Tracking ultrafast electrons with light and table salt",
+      "link": "https://phys.org/news/2026-12-tracking-ultrafast-electrons-table-salt.html",
+      "desc": "Water is the medium of life. Much of chemistry and almost all biochemistry take place in an aqueous solution. In many chemical and biological reactions, electrons are the first to move right at the beginning: whether it is light that excites a molecule, charge that is transferred from one molecule…",
+      "date": "Dec 09, 2026",
+      "published_utc": "2026-12-09 19:50 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-an-att.jpg"
     }
   ]
 }
