@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 22:47 UTC",
+  "updated": "2026-12-11 15:09 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -15,12 +15,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Stacked nanosheets produce laser-like emission at ultralow power",
-      "link": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
-      "desc": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet. The researchers showed that this…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 23:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ucla-scientists-turn-a.jpg"
+      "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
+      "link": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
+      "desc": "Controlling the orientation of magnetism in materials is essential for developing versatile magnetic technologies, including memory devices and sensors. A key property governing this behavior is magnetic anisotropy, which determines the preferred orientation of atomic magnetic moments, or spins,…",
+      "date": "Dec 11, 2026",
+      "published_utc": "2026-12-11 10:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-chemical-strategy-fo.jpg"
     },
     {
       "topic": "Physics",
@@ -35,22 +35,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Atomic clocks in space could detect gravitational waves that current observatories miss",
-      "link": "https://phys.org/news/2026-12-atomic-clocks-space-gravitational-current.html",
-      "desc": "Microwave atomic clocks were once the world's best timekeepers and are still used to define the second to a precision of 1 part in 10 million billion—16 decimal places.",
-      "date": "Dec 10, 2026",
-      "published_utc": "2026-12-10 11:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-time-is-ripe-for-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "New transfer method brings graphene electronics closer to large-scale manufacturing",
-      "link": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html",
-      "desc": "Graphene has long been regarded as a promising material for the electronics and quantum technologies of the future. However, one major obstacle has been the production of larger areas of graphene that meet the required quality standards and can be transferred to electronic components. Now,…",
-      "date": "Dec 09, 2026",
-      "published_utc": "2026-12-09 23:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-approach-overcomes.jpg"
+      "title": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
+      "link": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+      "desc": "Chirality is a property found throughout nature. Our hands are the best-known example: They are mirror images of each other but cannot be perfectly superimposed. In chemistry and biology, chirality is especially important because two mirror-image versions of the same molecule can behave very…",
+      "date": "Dec 11, 2026",
+      "published_utc": "2026-12-11 02:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/following-the-footprin.jpg"
     },
     {
       "topic": "Physics",
@@ -65,12 +55,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
-      "link": "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html",
-      "desc": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions.",
-      "date": "Dec 10, 2026",
-      "published_utc": "2026-12-10 14:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/weak-magnetic-fields-t.jpg"
+      "title": "Particle accelerator test points to simpler cooling for future machines",
+      "link": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+      "desc": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and…",
+      "date": "Dec 11, 2026",
+      "published_utc": "2026-12-11 14:57 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/raising-the-operating.jpg"
     },
     {
       "topic": "Physics",
@@ -91,6 +81,16 @@
       "date": "Dec 10, 2026",
       "published_utc": "2026-12-10 20:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/coronavirus-1.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
+      "link": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "desc": "It sounds almost logically impossible: Electrons travel through an electron microscope and are used to create an image of an object that they have never come into contact with. At TU Wien, this feat has now been achieved with the help of a quantum physics trick.",
+      "date": "Dec 10, 2026",
+      "published_utc": "2026-12-10 20:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg"
     }
   ]
 }
