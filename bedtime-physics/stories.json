@@ -1,96 +1,26 @@
 {
-  "updated": "2026-12-12 09:36 UTC",
+  "updated": "2026-12-13 04:28 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
-      "link": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
-      "desc": "Controlling the orientation of magnetism in materials is essential for developing versatile magnetic technologies, including memory devices and sensors. A key property governing this behavior is magnetic anisotropy, which determines the preferred orientation of atomic magnetic moments, or spins,…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 10:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-chemical-strategy-fo.jpg"
+      "topic": "Quantum",
+      "source": "ScienceDaily Quantum",
+      "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "desc": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought…",
+      "date": "Dec 12, 2026",
+      "published_utc": "2026-12-12 13:45 UTC",
+      "image": ""
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
-      "link": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
-      "desc": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 20:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ultrafast-magnetic-res.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Next-generation ALMA Band 6 receiver achieves first light",
-      "link": "https://phys.org/news/2026-12-generation-alma-band.html",
-      "desc": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA antenna. The successful test marks a milestone for ALMA's Wideband Sensitivity…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-close-up-of-the-alma.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
-      "link": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
-      "desc": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kelvin, its electrons begin to behave as…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 20:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/einstein-on-a-quantum.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Chaotic quantum systems could make the most precise stopwatches",
-      "link": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
-      "desc": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one part—a hallmark of quantum chaos. Even so, a small part of…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 20:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg"
-    },
-    {
-      "topic": "Math/Physics",
-      "source": "Quanta Magazine",
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-      "desc": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 16:15 UTC",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
-      "link": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
-      "desc": "Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge amount of pressure to an ultrathin film of nickelate to enhance its superconductivity. They used two diamonds to compress the material. As…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/close-up-of-a-cylindri.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "New self‑cleaning materials could make solar panels more efficient",
-      "link": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
-      "desc": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 16:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/diagram-it-is-harder-t.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Particle accelerator test points to simpler cooling for future machines",
-      "link": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
-      "desc": "For more than three decades, a silvery metal called niobium has reigned supreme as the material of choice for building new particle accelerators. Tons of this material have been used to build and upgrade unique and powerful research machines across the nation, from Virginia to California, and…",
-      "date": "Dec 11, 2026",
-      "published_utc": "2026-12-11 14:57 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/raising-the-operating.jpg"
+      "title": "Light can be tied into bright, complex knots",
+      "link": "https://phys.org/news/2026-12-bright-complex.html",
+      "desc": "When light passes through a rippling pool of water, it can form bright patterns called \"caustics,\" where many light rays converge. Caustics can also be arranged into tied loops—but until now, these \"optical knots\" have traced dark or dim lines, making them difficult to visualize directly.",
+      "date": "Dec 12, 2026",
+      "published_utc": "2026-12-12 18:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/light-can-be-tied-into.jpg"
     }
   ]
 }
