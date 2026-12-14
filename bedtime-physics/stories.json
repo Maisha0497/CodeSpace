@@ -1,16 +1,36 @@
 {
-  "updated": "2026-12-13 21:40 UTC",
+  "updated": "2026-12-14 14:09 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Quantum",
       "source": "ScienceDaily Quantum",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-      "desc": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable. Although these fluctuations are…",
-      "date": "Dec 13, 2026",
-      "published_utc": "2026-12-13 13:13 UTC",
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "desc": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 11:31 UTC",
       "image": ""
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Scientists capture the first moments of electron motion in liquids",
+      "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+      "desc": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of…",
+      "date": "Dec 13, 2026",
+      "published_utc": "2026-12-13 22:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "How milliseconds become decades: New model explains epigenetic aging",
+      "link": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
+      "desc": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 14:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-milliseconds-becom.jpg"
     }
   ]
 }
