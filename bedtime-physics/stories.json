@@ -1,36 +1,96 @@
 {
-  "updated": "2026-12-14 14:09 UTC",
+  "updated": "2026-12-15 13:57 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
+      "link": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+      "desc": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant electrical or heat input. As integrated photonic circuit technology advances, there is a…",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 21:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-photonic-device-that.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Cobalt atoms uncover new evidence for loop currents in a quantum metal",
+      "link": "https://phys.org/news/2026-12-cobalt-atoms-uncover-evidence-loop.html",
+      "desc": "In physics, there are sometimes decades between a theoretical prediction and its experimental confirmation. This also applies to loop current states, in which electrons form microscopic closed current loops, thereby creating magnetic fields. There have long been indications of their existence…",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 16:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-physics-new-ev.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A first-order polarization process as an alternative to antiferroelectricity",
+      "link": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
+      "desc": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Liège has demonstrated that double hysteresis loops—characteristic of antiferroelectric materials—can also be achieved in a ferroelectric material, thanks to a mechanism inspired by magnetism, paving…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 00:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-first-order-polariza.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Unusual sideways motion seen in magnetic materials emerges in flowing liquid crystals",
+      "link": "https://phys.org/news/2026-12-unusual-sideways-motion-magnetic-materials.html",
+      "desc": "An analog of the skyrmion Hall effect, a sideways motion associated with tiny magnetic structures called skyrmions, has turned up in an unlikely setting: flowing liquid crystals. A team led by scientists affiliated with Hiroshima University's International Institute for Sustainability with Knotted…",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/unusual-sideways-motio.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
+      "link": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
+      "desc": "A research team at The Hong Kong Polytechnic University (PolyU) has revealed for the first time the existence of topological vortices inside bulk piezoelectric crystals and successfully engineered these microstructures to substantially boost the materials' electromechanical performance.",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 20:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/topological-vortices-i.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
+      "link": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+      "desc": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 00:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-discovered-trick.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters",
+      "link": "https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html",
+      "desc": "Imagine trying to place a handful of tiny lights exactly where you want them in three-dimensional space—not approximately but with atomic precision. That is the challenge our team at CEA-Grenoble and the Institute for Advanced Biosciences in Grenoble has taken on. We have created DNA tetrahedra…",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 22:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dna-tetrahedra-carry-a.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
+      "link": "https://phys.org/news/2026-12-ultrathin-metal-surfaces-shifting-nanoscale.html",
+      "desc": "Researchers have discovered a new way to produce structural colors using plasmonic surfaces. These ultrathin surfaces contain nanoscale metal structures that interact with light. Until now, their optical properties have typically been fixed during fabrication. The findings are published in Advanced…",
+      "date": "Dec 14, 2026",
+      "published_utc": "2026-12-14 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-create-ult-2.jpg"
+    },
+    {
       "topic": "Quantum",
       "source": "ScienceDaily Quantum",
-      "title": "Tiny wires that outperform copper could revolutionize computer chips",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "desc": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 11:31 UTC",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "desc": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 04:26 UTC",
       "image": ""
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Scientists capture the first moments of electron motion in liquids",
-      "link": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-      "desc": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of…",
-      "date": "Dec 13, 2026",
-      "published_utc": "2026-12-13 22:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "How milliseconds become decades: New model explains epigenetic aging",
-      "link": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
-      "desc": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 14:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-milliseconds-becom.jpg"
     }
   ]
 }
