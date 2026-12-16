@@ -1,16 +1,46 @@
 {
-  "updated": "2026-12-16 08:35 UTC",
+  "updated": "2026-12-16 21:05 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
+      "topic": "Quantum",
+      "source": "Phys.org Quantum",
+      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+      "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "desc": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 12:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-based-nuclea.jpg"
+    },
+    {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Reading spin waves with simple circuits improves computing while cutting measurements",
-      "link": "https://phys.org/news/2026-12-simple-circuits.html",
-      "desc": "A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both higher performance and simpler circuitry in physical reservoir computing, which is a type of AI that uses the complex physical phenomena in…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 19:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/simple-circuitry-that.jpg"
+      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
+      "link": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+      "desc": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/frontier-supercomputer.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Lower-cost nanomanufacturing may transform medical devices",
+      "link": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
+      "desc": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 19:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lower-cost-nanomanufac.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Chemical clue leads custom AI model to new family of superconductors",
+      "link": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+      "desc": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a machine-learning model trained on…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 10:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chemical-clue-leads-cu.jpg"
     },
     {
       "topic": "Physics",
@@ -25,6 +55,16 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Finding answers through the noise: Analyzing the 'hum' of data centers",
+      "link": "https://phys.org/news/2026-12-noise-centers.html",
+      "desc": "With the advent of artificial intelligence, the construction of data centers has become a growing concern for American communities. Data centers can cause noise pollution, often characterized by a low-frequency hum, because of the equipment necessary to cool their servers.",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 15:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/finding-answers-throug.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Real-time look at cable bacteria's wiring could inform future bioelectronics",
       "link": "https://phys.org/news/2026-12-real-cable-bacteria-wiring-future.html",
       "desc": "From pacemakers and cochlear implants to implantable infusion pumps, modern medicine is equipped to treat illness using tools once seen only in science fiction. While equally groundbreaking and lifesaving, those devices are made with artificial materials—metals and plastics created in…",
@@ -33,64 +73,24 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-electric-bacteri.jpg"
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation",
-      "link": "https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html",
-      "desc": "Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research team investigated the fundamental characteristics of Mach wave radiation through numerical simulations of compressible laminar jets subjected…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 13:50 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-wave-of-mach-mak.jpg"
+      "topic": "Quantum",
+      "source": "Phys.org Quantum",
+      "title": "Scientists clear up the twisted history of corkscrew light",
+      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
+      "desc": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 19:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Designing an acoustically intimate Shakespeare theater outdoors",
-      "link": "https://phys.org/news/2026-12-acoustically-intimate-shakespeare-theater-outdoors.html",
-      "desc": "Theater has a way of pulling the audience into the scene and creating a sense of intimacy that feels like an actor is talking directly to you, even if you're seated all the way across the room.",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 16:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/designing-an-acoustica.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Light and mechanical activation work together to break ferrocene nanohoops",
-      "link": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html",
-      "desc": "At the heart of new research from the University of Amsterdam is ferrocene, a molecule with a ferrous (Fe(II)) ion sandwiched between two cyclopentadienyl rings. It is a chemically robust, photostable molecule. However, when inserted in a polymer, ferrocene can rupture when the polymer chain is…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 17:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/light-and-mechanical-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Big brown bats use indirect echoes to detect objects hidden around corners",
-      "link": "https://phys.org/news/2026-12-big-brown-indirect-echoes-hidden.html",
-      "desc": "Bats are incredible animals. They are one of the few groups of animals that use echolocation to navigate, emitting ultrasonic pulses of sound that reflect off objects in their environment and give the bat in question a picture of what's ahead. But sometimes, what's ahead could be a grove of trees…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-bats-see-around.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process",
-      "link": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
-      "desc": "Exploring the origin of heavy elements in the universe is a central topic in nuclear astrophysics. The weak rapid neutron-capture process (weak r-process), first proposed about two decades ago, is the only known nucleosynthesis scenario that can explain the enhanced abundances of strontium, yttrium…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 21:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-unveil-rea.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Desktop gyroscope brings Einstein's special relativity into the engineering classroom",
-      "link": "https://phys.org/news/2026-12-desktop-gyroscope-einstein-special-classroom.html",
-      "desc": "More than 120 years after Albert Einstein published his first theory of relativity, Flinders University engineering students are getting new insights into this complex concept with a specially designed gyroscope.",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-spin-on-einsteins.jpg"
+      "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
+      "link": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
+      "desc": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the feasibility of this technology, ensuring the precision and…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 17:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-re.jpg"
     }
   ]
 }
