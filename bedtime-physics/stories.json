@@ -1,96 +1,96 @@
 {
-  "updated": "2026-12-15 13:57 UTC",
+  "updated": "2026-12-16 08:35 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
-      "link": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
-      "desc": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant electrical or heat input. As integrated photonic circuit technology advances, there is a…",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 21:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-photonic-device-that.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Cobalt atoms uncover new evidence for loop currents in a quantum metal",
-      "link": "https://phys.org/news/2026-12-cobalt-atoms-uncover-evidence-loop.html",
-      "desc": "In physics, there are sometimes decades between a theoretical prediction and its experimental confirmation. This also applies to loop current states, in which electrons form microscopic closed current loops, thereby creating magnetic fields. There have long been indications of their existence…",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 16:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-physics-new-ev.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "A first-order polarization process as an alternative to antiferroelectricity",
-      "link": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
-      "desc": "A research team led by scientists from the Theoretical Materials Physics Group at the University of Liège has demonstrated that double hysteresis loops—characteristic of antiferroelectric materials—can also be achieved in a ferroelectric material, thanks to a mechanism inspired by magnetism, paving…",
+      "title": "Reading spin waves with simple circuits improves computing while cutting measurements",
+      "link": "https://phys.org/news/2026-12-simple-circuits.html",
+      "desc": "A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both higher performance and simpler circuitry in physical reservoir computing, which is a type of AI that uses the complex physical phenomena in…",
       "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 00:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-first-order-polariza.jpg"
+      "published_utc": "2026-12-15 19:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/simple-circuitry-that.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Unusual sideways motion seen in magnetic materials emerges in flowing liquid crystals",
-      "link": "https://phys.org/news/2026-12-unusual-sideways-motion-magnetic-materials.html",
-      "desc": "An analog of the skyrmion Hall effect, a sideways motion associated with tiny magnetic structures called skyrmions, has turned up in an unlikely setting: flowing liquid crystals. A team led by scientists affiliated with Hiroshima University's International Institute for Sustainability with Knotted…",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/unusual-sideways-motio.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
-      "link": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
-      "desc": "A research team at The Hong Kong Polytechnic University (PolyU) has revealed for the first time the existence of topological vortices inside bulk piezoelectric crystals and successfully engineered these microstructures to substantially boost the materials' electromechanical performance.",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 20:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/topological-vortices-i.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
-      "link": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-      "desc": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir…",
+      "title": "X-ray method reveals hidden defects in qubits",
+      "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+      "desc": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate…",
       "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 00:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-discovered-trick.jpg"
+      "published_utc": "2026-12-15 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/white-beam-strikes-a-d.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "DNA tetrahedra carry controlled numbers of atomically precise gold nanoclusters",
-      "link": "https://phys.org/news/2026-12-dna-tetrahedra-atomically-precise-gold.html",
-      "desc": "Imagine trying to place a handful of tiny lights exactly where you want them in three-dimensional space—not approximately but with atomic precision. That is the challenge our team at CEA-Grenoble and the Institute for Advanced Biosciences in Grenoble has taken on. We have created DNA tetrahedra…",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 22:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dna-tetrahedra-carry-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Light changes the color of ultrathin metal surfaces by shifting nanoscale gaps",
-      "link": "https://phys.org/news/2026-12-ultrathin-metal-surfaces-shifting-nanoscale.html",
-      "desc": "Researchers have discovered a new way to produce structural colors using plasmonic surfaces. These ultrathin surfaces contain nanoscale metal structures that interact with light. Until now, their optical properties have typically been fixed during fabrication. The findings are published in Advanced…",
-      "date": "Dec 14, 2026",
-      "published_utc": "2026-12-14 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-create-ult-2.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "ScienceDaily Quantum",
-      "title": "One of the biggest assumptions about dark matter may be wrong",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-      "desc": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "title": "Real-time look at cable bacteria's wiring could inform future bioelectronics",
+      "link": "https://phys.org/news/2026-12-real-cable-bacteria-wiring-future.html",
+      "desc": "From pacemakers and cochlear implants to implantable infusion pumps, modern medicine is equipped to treat illness using tools once seen only in science fiction. While equally groundbreaking and lifesaving, those devices are made with artificial materials—metals and plastics created in…",
       "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 04:26 UTC",
-      "image": ""
+      "published_utc": "2026-12-15 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-electric-bacteri.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation",
+      "link": "https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html",
+      "desc": "Mach waves are a major noise source in supersonic jets, but their formation and behavior are not fully understood. An Osaka Metropolitan University research team investigated the fundamental characteristics of Mach wave radiation through numerical simulations of compressible laminar jets subjected…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 13:50 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-wave-of-mach-mak.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Designing an acoustically intimate Shakespeare theater outdoors",
+      "link": "https://phys.org/news/2026-12-acoustically-intimate-shakespeare-theater-outdoors.html",
+      "desc": "Theater has a way of pulling the audience into the scene and creating a sense of intimacy that feels like an actor is talking directly to you, even if you're seated all the way across the room.",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 16:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/designing-an-acoustica.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Light and mechanical activation work together to break ferrocene nanohoops",
+      "link": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html",
+      "desc": "At the heart of new research from the University of Amsterdam is ferrocene, a molecule with a ferrous (Fe(II)) ion sandwiched between two cyclopentadienyl rings. It is a chemically robust, photostable molecule. However, when inserted in a polymer, ferrocene can rupture when the polymer chain is…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 17:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/light-and-mechanical-a.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Big brown bats use indirect echoes to detect objects hidden around corners",
+      "link": "https://phys.org/news/2026-12-big-brown-indirect-echoes-hidden.html",
+      "desc": "Bats are incredible animals. They are one of the few groups of animals that use echolocation to navigate, emitting ultrasonic pulses of sound that reflect off objects in their environment and give the bat in question a picture of what's ahead. But sometimes, what's ahead could be a grove of trees…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-bats-see-around.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process",
+      "link": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
+      "desc": "Exploring the origin of heavy elements in the universe is a central topic in nuclear astrophysics. The weak rapid neutron-capture process (weak r-process), first proposed about two decades ago, is the only known nucleosynthesis scenario that can explain the enhanced abundances of strontium, yttrium…",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 21:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-unveil-rea.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Desktop gyroscope brings Einstein's special relativity into the engineering classroom",
+      "link": "https://phys.org/news/2026-12-desktop-gyroscope-einstein-special-classroom.html",
+      "desc": "More than 120 years after Albert Einstein published his first theory of relativity, Flinders University engineering students are getting new insights into this complex concept with a specially designed gyroscope.",
+      "date": "Dec 15, 2026",
+      "published_utc": "2026-12-15 19:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-spin-on-einsteins.jpg"
     }
   ]
 }
