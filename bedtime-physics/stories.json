@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 05:54 UTC",
+  "updated": "2026-12-17 13:08 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -11,16 +11,6 @@
       "date": "Dec 16, 2026",
       "published_utc": "2026-12-16 23:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/superconductivity-in-h.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "Phys.org Quantum",
-      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
-      "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
-      "desc": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 12:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-based-nuclea.jpg"
     },
     {
       "topic": "Physics",
@@ -55,16 +45,6 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Chemical clue leads custom AI model to new family of superconductors",
-      "link": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
-      "desc": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a machine-learning model trained on…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 10:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chemical-clue-leads-cu.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
       "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
       "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
       "desc": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\"…",
@@ -91,6 +71,26 @@
       "date": "Dec 16, 2026",
       "published_utc": "2026-12-16 15:10 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/finding-answers-throug.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
+      "link": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+      "desc": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense, broad-spectrum cold-neutron beam has been demonstrated over 60 days. SuperSUN…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 23:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/supersun-a-high-densit.jpg"
+    },
+    {
+      "topic": "Quantum",
+      "source": "Phys.org Quantum",
+      "title": "Scientists clear up the twisted history of corkscrew light",
+      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
+      "desc": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 19:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg"
     }
   ]
 }
