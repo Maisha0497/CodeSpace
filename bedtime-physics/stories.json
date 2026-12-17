@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 13:08 UTC",
+  "updated": "2026-12-17 22:06 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -15,32 +15,62 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
-      "link": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
-      "desc": "In the quest to harness fusion energy, keeping a fusion reaction going is as central a challenge as creating one. But whether certain particles released by fusion actually help or hinder the process has been an open question that researchers have pondered for decades. Now, simulations on the…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 20:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/frontier-supercomputer.jpg"
+      "title": "Mimicking the sounds of the sea to send secret signals",
+      "link": "https://phys.org/news/2026-12-mimicking-sea-secret.html",
+      "desc": "For underwater communication, electromagnetic waves—which are rapidly attenuated—are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by—and potentially hazardous to—marine life.",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 20:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mimicking-the-sounds-o.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
-      "link": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
-      "desc": "Far enough apart to retain their individual properties, yet close enough to interact positively—this delicate balance between layers, based on a kind of \"one for all and all for one\" at the atomic scale, could be the key to promoting high-temperature superconductivity in materials with a…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-super.jpg"
+      "title": "Seeing empty electronic states more clearly than ever",
+      "link": "https://phys.org/news/2026-12-electronic-states.html",
+      "desc": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it conducts electricity, absorbs light and accepts electrons, providing insight…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 19:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeing-empty-electroni-1.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Lower-cost nanomanufacturing may transform medical devices",
-      "link": "https://phys.org/news/2026-12-nanomanufacturing-medical-devices.html",
-      "desc": "Researchers from RMIT University have helped map the future of a manufacturing technology that could dramatically reduce the cost of producing next-generation medical devices, sensors and optical technologies. Published in Nature Photonics, the article examines advances in upconversion laser…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 19:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lower-cost-nanomanufac.jpg"
+      "title": "A century of quantum spin: From probing protons to searching for dark matter",
+      "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
+      "desc": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 19:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-explore-how.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Extreme cold advance paves the way for interconnected quantum computers",
+      "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "desc": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-in-extrem.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
+      "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
+      "desc": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
+      "link": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
+      "desc": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 18:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scanning-tunneling-mic.jpg"
     },
     {
       "topic": "Physics",
@@ -55,42 +85,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better",
-      "link": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html",
-      "desc": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium atoms thick, and stacked them into…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 21:50 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-near.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Finding answers through the noise: Analyzing the 'hum' of data centers",
-      "link": "https://phys.org/news/2026-12-noise-centers.html",
-      "desc": "With the advent of artificial intelligence, the construction of data centers has become a growing concern for American communities. Data centers can cause noise pollution, often characterized by a low-frequency hum, because of the equipment necessary to cool their servers.",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 15:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/finding-answers-throug.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
       "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
       "link": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
       "desc": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense, broad-spectrum cold-neutron beam has been demonstrated over 60 days. SuperSUN…",
       "date": "Dec 16, 2026",
       "published_utc": "2026-12-16 23:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/supersun-a-high-densit.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "Phys.org Quantum",
-      "title": "Scientists clear up the twisted history of corkscrew light",
-      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-      "desc": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg"
     }
   ]
 }
