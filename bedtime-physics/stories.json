@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-16 21:05 UTC",
+  "updated": "2026-12-17 05:54 UTC",
   "fresh_window_hours": 24,
   "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "link": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+      "desc": "Materials that conduct electricity at room temperature without electrical resistance could revolutionize energy transmission, quantum technologies and many other technical applications. Typically, this phenomenon—known as superconductivity—occurs well below ambient temperature.",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/superconductivity-in-h.jpg"
+    },
     {
       "topic": "Quantum",
       "source": "Phys.org Quantum",
@@ -21,6 +31,16 @@
       "date": "Dec 16, 2026",
       "published_utc": "2026-12-16 20:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/frontier-supercomputer.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
+      "link": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
+      "desc": "Far enough apart to retain their individual properties, yet close enough to interact positively—this delicate balance between layers, based on a kind of \"one for all and all for one\" at the atomic scale, could be the key to promoting high-temperature superconductivity in materials with a…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-temperature-super.jpg"
     },
     {
       "topic": "Physics",
@@ -45,12 +65,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "X-ray method reveals hidden defects in qubits",
-      "link": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
-      "desc": "Quantum computers promise big advances, but their performance depends on their smallest, most fragile components—qubits. In a study published in Physical Review Applied, a team led by the U.S. Department of Energy's (DOE) SLAC National Accelerator Laboratory demonstrated a new method to investigate…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/white-beam-strikes-a-d.jpg"
+      "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
+      "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+      "desc": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\"…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 03:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-supr.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better",
+      "link": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html",
+      "desc": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium atoms thick, and stacked them into…",
+      "date": "Dec 16, 2026",
+      "published_utc": "2026-12-16 21:50 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-near.jpg"
     },
     {
       "topic": "Physics",
@@ -61,36 +91,6 @@
       "date": "Dec 16, 2026",
       "published_utc": "2026-12-16 15:10 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/finding-answers-throug.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Real-time look at cable bacteria's wiring could inform future bioelectronics",
-      "link": "https://phys.org/news/2026-12-real-cable-bacteria-wiring-future.html",
-      "desc": "From pacemakers and cochlear implants to implantable infusion pumps, modern medicine is equipped to treat illness using tools once seen only in science fiction. While equally groundbreaking and lifesaving, those devices are made with artificial materials—metals and plastics created in…",
-      "date": "Dec 15, 2026",
-      "published_utc": "2026-12-15 23:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-electric-bacteri.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "Phys.org Quantum",
-      "title": "Scientists clear up the twisted history of corkscrew light",
-      "link": "https://phys.org/news/2026-12-scientists-history-corkscrew.html",
-      "desc": "When chemist Michael Zuerch agreed last year to be an external reviewer for a physics graduate student's qualifying exam—the final step before embarking on a Ph.D. project—he expected to hear a routine recitation of fundamental physics.",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-clear-up-tw.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
-      "link": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
-      "desc": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the feasibility of this technology, ensuring the precision and…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 17:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-re.jpg"
     }
   ]
 }
