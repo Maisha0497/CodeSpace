@@ -1,66 +1,66 @@
 {
-  "updated": "2026-12-18 12:48 UTC",
+  "updated": "2026-12-18 22:00 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Mimicking the sounds of the sea to send secret signals",
-      "link": "https://phys.org/news/2026-12-mimicking-sea-secret.html",
-      "desc": "For underwater communication, electromagnetic waves—which are rapidly attenuated—are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by—and potentially hazardous to—marine life.",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 20:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mimicking-the-sounds-o.jpg"
+      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
+      "link": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
+      "desc": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research opens the door to future studies of…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 20:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-cavities-trap-lig.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Seeing empty electronic states more clearly than ever",
-      "link": "https://phys.org/news/2026-12-electronic-states.html",
-      "desc": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it conducts electricity, absorbs light and accepts electrons, providing insight…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 19:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeing-empty-electroni-1.jpg"
+      "title": "Physicists discover a new way to control nuclear spins in silicon",
+      "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "desc": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 14:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "A century of quantum spin: From probing protons to searching for dark matter",
-      "link": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
-      "desc": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-explore-how.jpg"
+      "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
+      "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
+      "desc": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have developed a way to make zinc oxide…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 13:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sound-waves-and-millin.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Extreme cold advance paves the way for interconnected quantum computers",
-      "link": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-      "desc": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-in-extrem.jpg"
+      "title": "Reading hidden polarization patterns with quantum light",
+      "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "desc": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 20:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
-      "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
-      "desc": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 20:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg"
+      "title": "Physicists uncover a fundamental rule for magnetic memory switching",
+      "link": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+      "desc": "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong University of Science and Technology (HKUST) and Tsinghua University has developed a…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 21:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hkust-and-tsinghua-phy.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
-      "link": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
-      "desc": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 18:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scanning-tunneling-mic.jpg"
+      "title": "Your cells coordinate using 'handshakes,' model suggests",
+      "link": "https://phys.org/news/2026-12-cells-handshakes.html",
+      "desc": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\"",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 16:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-cells-coordinate-1.jpg"
     },
     {
       "topic": "Physics",
@@ -75,22 +75,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "New research shows quantum contextuality on large scale",
-      "link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
-      "desc": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 14:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-contextuality.jpg"
+      "title": "Physics explains how breast tumors develop over years",
+      "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
+      "desc": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physics-explains-how-b.jpg"
     },
     {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
-      "link": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
-      "desc": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow,…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 19:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gpu-accelerated-3d-sim.jpg"
+      "topic": "Math/Physics",
+      "source": "Quanta Magazine",
+      "title": "Why Does Nature Rhyme?",
+      "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "desc": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 14:37 UTC",
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp"
     }
   ]
 }
