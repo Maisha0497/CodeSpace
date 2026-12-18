@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-17 22:06 UTC",
+  "updated": "2026-12-18 05:25 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "link": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
-      "desc": "Materials that conduct electricity at room temperature without electrical resistance could revolutionize energy transmission, quantum technologies and many other technical applications. Typically, this phenomenon—known as superconductivity—occurs well below ambient temperature.",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 23:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/superconductivity-in-h.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -75,22 +65,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
-      "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
-      "desc": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\"…",
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "desc": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of…",
       "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 03:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-supr.jpg"
+      "published_utc": "2026-12-17 22:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
-      "link": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
-      "desc": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense, broad-spectrum cold-neutron beam has been demonstrated over 60 days. SuperSUN…",
-      "date": "Dec 16, 2026",
-      "published_utc": "2026-12-16 23:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/supersun-a-high-densit.jpg"
+      "title": "New research shows quantum contextuality on large scale",
+      "link": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+      "desc": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 14:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-contextuality.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
+      "link": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
+      "desc": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow,…",
+      "date": "Dec 17, 2026",
+      "published_utc": "2026-12-17 19:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gpu-accelerated-3d-sim.jpg"
     }
   ]
 }
