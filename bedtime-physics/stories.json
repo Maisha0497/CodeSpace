@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 12:11 UTC",
+  "updated": "2026-12-19 17:08 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -21,26 +21,6 @@
       "date": "Dec 18, 2026",
       "published_utc": "2026-12-18 20:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-cavities-trap-lig.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Physicists discover a new way to control nuclear spins in silicon",
-      "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-      "desc": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external…",
-      "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 14:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
-      "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
-      "desc": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have developed a way to make zinc oxide…",
-      "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 13:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sound-waves-and-millin.jpg"
     },
     {
       "topic": "Physics",
@@ -75,22 +55,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Your cells coordinate using 'handshakes,' model suggests",
-      "link": "https://phys.org/news/2026-12-cells-handshakes.html",
-      "desc": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\"",
+      "title": "Artificial cells learn to release their own products as droplets without rupturing",
+      "link": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html",
+      "desc": "Living cells continuously manufacture, package and release molecules such as proteins and nucleic acids. To accomplish this, they rely on highly complex molecular machinery that transports cargo across cellular membranes. Recreating such functions in artificial cells has long been a major…",
       "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 16:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-cells-coordinate-1.jpg"
+      "published_utc": "2026-12-18 20:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artificial-cells-learn.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Physics explains how breast tumors develop over years",
-      "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
-      "desc": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical…",
+      "title": "Bunny-shaped water droplets: 3D frameworks open up new insights into gas-liquid interfaces",
+      "link": "https://phys.org/news/2026-12-bunny-droplets-3d-frameworks-insights.html",
+      "desc": "Droplets in the air and bubbles under water usually take on the simplest—mostly spherical—shape. This phenomenon is due to surface tension, which minimizes the interface between water and air. Researchers at the Karlsruhe Institute of Technology (KIT) have now developed a technology that enables…",
       "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 15:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physics-explains-how-b.jpg"
+      "published_utc": "2026-12-18 18:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bunny-shaped-water-dro.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "To speed up muons, scientists have to make them sluggish first",
+      "link": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
+      "desc": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, to the point that they can be lost to…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 17:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/to-speed-up-muons-scie.jpg"
     }
   ]
 }
