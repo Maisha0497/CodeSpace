@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-18 22:00 UTC",
+  "updated": "2026-12-19 05:15 UTC",
   "fresh_window_hours": 24,
   "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "desc": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 23:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-is-fluctuation-en.jpg"
+    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -55,6 +65,16 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water",
+      "link": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
+      "desc": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, which refer to changes in a material's optical properties in response to an…",
+      "date": "Dec 18, 2026",
+      "published_utc": "2026-12-18 22:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kerr-effect-of-interfa.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Your cells coordinate using 'handshakes,' model suggests",
       "link": "https://phys.org/news/2026-12-cells-handshakes.html",
       "desc": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\"",
@@ -65,32 +85,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-      "link": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-      "desc": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of…",
-      "date": "Dec 17, 2026",
-      "published_utc": "2026-12-17 22:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
       "title": "Physics explains how breast tumors develop over years",
       "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
       "desc": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical…",
       "date": "Dec 18, 2026",
       "published_utc": "2026-12-18 15:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physics-explains-how-b.jpg"
-    },
-    {
-      "topic": "Math/Physics",
-      "source": "Quanta Magazine",
-      "title": "Why Does Nature Rhyme?",
-      "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "desc": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 14:37 UTC",
-      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp"
     }
   ]
 }
