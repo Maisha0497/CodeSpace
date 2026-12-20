@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-19 21:20 UTC",
+  "updated": "2026-12-20 05:03 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
-      "link": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
-      "desc": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new…",
-      "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 23:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/what-is-fluctuation-en.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -25,22 +15,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water",
-      "link": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
-      "desc": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, which refer to changes in a material's optical properties in response to an…",
-      "date": "Dec 18, 2026",
-      "published_utc": "2026-12-18 22:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/kerr-effect-of-interfa.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
       "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
       "link": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
       "desc": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations…",
       "date": "Dec 19, 2026",
       "published_utc": "2026-12-19 19:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gtc-achieves-its-h.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Protein self-assembly offers clues to how neurons build their synapses",
+      "link": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+      "desc": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next.",
+      "date": "Dec 19, 2026",
+      "published_utc": "2026-12-19 22:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-how-protein.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Researchers develop new ways to understand binding in complex proteins",
+      "link": "https://phys.org/news/2026-12-ways-complex-proteins.html",
+      "desc": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical…",
+      "date": "Dec 20, 2026",
+      "published_utc": "2026-12-20 00:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/complex-proteins.jpg"
     },
     {
       "topic": "Physics",
