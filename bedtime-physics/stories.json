@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-20 12:19 UTC",
+  "updated": "2026-12-20 21:38 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
-      "link": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
-      "desc": "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic…",
-      "date": "Dec 19, 2026",
-      "published_utc": "2026-12-19 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/record-breaking-effect.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
-      "link": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
-      "desc": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations…",
-      "date": "Dec 19, 2026",
-      "published_utc": "2026-12-19 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-gtc-achieves-its-h.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -35,22 +15,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+      "link": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
+      "desc": "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia…",
+      "date": "Dec 20, 2026",
+      "published_utc": "2026-12-20 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brown-spotted-mothlike.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "link": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+      "desc": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid…",
+      "date": "Dec 20, 2026",
+      "published_utc": "2026-12-20 18:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-lanternfly-whi.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Researchers develop new ways to understand binding in complex proteins",
       "link": "https://phys.org/news/2026-12-ways-complex-proteins.html",
       "desc": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical…",
       "date": "Dec 20, 2026",
       "published_utc": "2026-12-20 00:30 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/complex-proteins.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "First images from Roman telescope foretell bright future",
-      "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-      "desc": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
-      "date": "Dec 19, 2026",
-      "published_utc": "2026-12-19 20:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/carina-nebula-image-fr-1.jpg"
     }
   ]
 }
