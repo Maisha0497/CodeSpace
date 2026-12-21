@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-20 21:38 UTC",
+  "updated": "2026-12-21 05:42 UTC",
   "fresh_window_hours": 24,
   "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Protein self-assembly offers clues to how neurons build their synapses",
-      "link": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
-      "desc": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitted from one cell to the next.",
-      "date": "Dec 19, 2026",
-      "published_utc": "2026-12-19 22:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-how-protein.jpg"
-    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -25,22 +15,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "A Dutch train platform reveals the physics of waiting",
+      "link": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
+      "desc": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and…",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 05:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-dutch-train-platform.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
       "link": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
       "desc": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid…",
       "date": "Dec 20, 2026",
       "published_utc": "2026-12-20 18:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-lanternfly-whi.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Researchers develop new ways to understand binding in complex proteins",
-      "link": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-      "desc": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas. Rice University's Angel Martí recently published a paper in Biophysical…",
-      "date": "Dec 20, 2026",
-      "published_utc": "2026-12-20 00:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/complex-proteins.jpg"
     }
   ]
 }
