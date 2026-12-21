@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-21 05:42 UTC",
+  "updated": "2026-12-21 15:26 UTC",
   "fresh_window_hours": 24,
   "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "New routes proposed for growing diamond and cubic boron nitride wires",
+      "link": "https://phys.org/news/2026-12-routes-diamond-cubic-boron-nitride.html",
+      "desc": "Rodney S. Ruoff, director of the Center for Multidimensional Carbon Materials within the Institute for Basic Science (IBS) and a distinguished professor at Ulsan National Institute of Science and Technology (UNIST), has proposed new experimental strategies for growing diamond and cubic boron…",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 14:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-routes-proposed-fo.jpg"
+    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -11,6 +21,16 @@
       "date": "Dec 20, 2026",
       "published_utc": "2026-12-20 19:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brown-spotted-mothlike.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A revolution in exoplanet direct imaging",
+      "link": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
+      "desc": "More than 6,000 exoplanets—distant worlds orbiting stars other than our sun—have been detected, yet fewer than 1% have actually been directly observed. Now, direct observation of exoplanets is entering a new era with the first on-sky observations with PLACID (Programmable Liquid-crystal Active…",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 15:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-revolution-in-exopla.jpg"
     },
     {
       "topic": "Physics",
@@ -25,12 +45,32 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Q&A: Your genome has its own particular architecture. It impacts your health more than you realize",
+      "link": "https://phys.org/news/2026-12-qa-genome-architecture-impacts-health.html",
+      "desc": "Your cells contain chromosomes made of double-stranded DNA. If the DNA in a single cell were stretched out end to end, it would reach nearly 6 feet (1.8 meters). To pack that much information into each cell, the DNA is tightly and intricately folded. But this molecular origami isn't just to save…",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 13:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/genome-4.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
       "link": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
       "desc": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid…",
       "date": "Dec 20, 2026",
       "published_utc": "2026-12-20 18:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-lanternfly-whi.jpg"
+    },
+    {
+      "topic": "Geoscience",
+      "source": "Eos",
+      "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
+      "link": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
+      "desc": "Deformation experiments on marine ice show it’s slightly softer than ice without impurities.",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 13:59 UTC",
+      "image": "https://eos.org/wp-content/uploads/2026/12/amery-ice-shelf-1024x576.jpg"
     }
   ]
 }
