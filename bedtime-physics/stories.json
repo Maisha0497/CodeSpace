@@ -1,56 +1,26 @@
 {
-  "updated": "2026-12-22 14:04 UTC",
+  "updated": "2026-12-22 23:08 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Scientists achieve electrically programmable light conversion on a chip",
-      "link": "https://phys.org/news/2026-12-scientists-electrically-programmable-conversion-chip.html",
-      "desc": "Scientists at Nanyang Technological University, Singapore (NTU Singapore) have developed a silicon photonic chip that uses electrical signals to control the conversion of light from one wavelength to another. Measuring a few tens of micrometers across, the device's light-conversion elements change…",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 18:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ntu-scientists-achieve.jpg"
+      "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
+      "link": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
+      "desc": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced computer memory and sensor devices.",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 20:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-magnetic-whirlwin.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Beyond space: Equation-solving metamaterials enter the time domain",
-      "link": "https://phys.org/news/2026-12-space-equation-metamaterials-domain.html",
-      "desc": "A pulse of electromagnetic waves, trapped between a mirror and a material that changes in space and time, can solve a mathematical equation simply by bouncing back and forth. This is the idea behind a study that researchers at the University of Sannio, the University of L'Aquila and the University…",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 19:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-space-equation.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "One AI dreams up next-generation quantum materials, while another screens them",
-      "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
-      "desc": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although individual AI models can solve many…",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 18:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
-      "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
-      "desc": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and great flexibility, all on a small chip.…",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 19:30 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Light offers a new way to control how semiconductors deform",
-      "link": "https://phys.org/news/2026-12-semiconductors-deform.html",
-      "desc": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can change the hardness of some semiconductors. Researchers at The University of…",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 18:50 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/programming-the-streng.jpg"
+      "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
+      "link": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
+      "desc": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 21:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tailoring-diamond-surf.jpg"
     },
     {
       "topic": "Physics",
@@ -65,12 +35,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Noise is the hidden ingredient that makes living crystals ripple",
-      "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
-      "desc": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties like the way vibrations and sound waves travel through living matter.",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 22:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-embryo-crysta.jpg"
+      "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
+      "link": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
+      "desc": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not…",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 20:50 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/charming-baryons-go-wi.jpg"
+    },
+    {
+      "topic": "Quantum",
+      "source": "ScienceDaily Quantum",
+      "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+      "desc": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting…",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 13:00 UTC",
+      "image": ""
     },
     {
       "topic": "Physics",
@@ -91,6 +71,26 @@
       "date": "Dec 22, 2026",
       "published_utc": "2026-12-22 00:20 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Simulations identify how drones could help during typhoons",
+      "link": "https://phys.org/news/2026-12-simulations-drones-typhoons.html",
+      "desc": "During a typhoon, unmanned aerial vehicles (UAVs) can potentially be used to conduct necessary services, like delivering emergency supplies and medication or surveying damage, without putting humans in the path of danger.",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 16:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/simulations-identify-h.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "What makes a cat keep purring—math may have the answer",
+      "link": "https://phys.org/news/2026-12-cat-purring-math.html",
+      "desc": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 21:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-grooming.jpg"
     }
   ]
 }
