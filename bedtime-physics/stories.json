@@ -1,76 +1,96 @@
 {
-  "updated": "2026-12-21 15:26 UTC",
+  "updated": "2026-12-22 00:37 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "New routes proposed for growing diamond and cubic boron nitride wires",
-      "link": "https://phys.org/news/2026-12-routes-diamond-cubic-boron-nitride.html",
-      "desc": "Rodney S. Ruoff, director of the Center for Multidimensional Carbon Materials within the Institute for Basic Science (IBS) and a distinguished professor at Ulsan National Institute of Science and Technology (UNIST), has proposed new experimental strategies for growing diamond and cubic boron…",
+      "title": "Scientists achieve electrically programmable light conversion on a chip",
+      "link": "https://phys.org/news/2026-12-scientists-electrically-programmable-conversion-chip.html",
+      "desc": "Scientists at Nanyang Technological University, Singapore (NTU Singapore) have developed a silicon photonic chip that uses electrical signals to control the conversion of light from one wavelength to another. Measuring a few tens of micrometers across, the device's light-conversion elements change…",
       "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 14:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-routes-proposed-fo.jpg"
+      "published_utc": "2026-12-21 18:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ntu-scientists-achieve.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
-      "link": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html",
-      "desc": "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia…",
-      "date": "Dec 20, 2026",
-      "published_utc": "2026-12-20 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brown-spotted-mothlike.jpg"
+      "title": "Beyond space: Equation-solving metamaterials enter the time domain",
+      "link": "https://phys.org/news/2026-12-space-equation-metamaterials-domain.html",
+      "desc": "A pulse of electromagnetic waves, trapped between a mirror and a material that changes in space and time, can solve a mathematical equation simply by bouncing back and forth. This is the idea behind a study that researchers at the University of Sannio, the University of L'Aquila and the University…",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 19:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-space-equation.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "A revolution in exoplanet direct imaging",
-      "link": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
-      "desc": "More than 6,000 exoplanets—distant worlds orbiting stars other than our sun—have been detected, yet fewer than 1% have actually been directly observed. Now, direct observation of exoplanets is entering a new era with the first on-sky observations with PLACID (Programmable Liquid-crystal Active…",
+      "title": "One AI dreams up next-generation quantum materials, while another screens them",
+      "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+      "desc": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although individual AI models can solve many…",
       "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 15:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-revolution-in-exopla.jpg"
+      "published_utc": "2026-12-21 18:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "A Dutch train platform reveals the physics of waiting",
-      "link": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
-      "desc": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and…",
+      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+      "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+      "desc": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and great flexibility, all on a small chip.…",
       "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 05:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-dutch-train-platform.jpg"
+      "published_utc": "2026-12-21 19:30 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Q&A: Your genome has its own particular architecture. It impacts your health more than you realize",
-      "link": "https://phys.org/news/2026-12-qa-genome-architecture-impacts-health.html",
-      "desc": "Your cells contain chromosomes made of double-stranded DNA. If the DNA in a single cell were stretched out end to end, it would reach nearly 6 feet (1.8 meters). To pack that much information into each cell, the DNA is tightly and intricately folded. But this molecular origami isn't just to save…",
+      "title": "Light offers a new way to control how semiconductors deform",
+      "link": "https://phys.org/news/2026-12-semiconductors-deform.html",
+      "desc": "The strength of a solid is usually determined by its composition and internal structure. Once the material has been made, changing its strength on demand is difficult. However, scientists have long known that light can change the hardness of some semiconductors. Researchers at The University of…",
       "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 13:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/genome-4.jpg"
+      "published_utc": "2026-12-21 18:50 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/programming-the-streng.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
-      "link": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
-      "desc": "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid…",
-      "date": "Dec 20, 2026",
-      "published_utc": "2026-12-20 18:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spotted-lanternfly-whi.jpg"
+      "title": "The anatomy of color: Researchers decode the responses of individual retinal cells",
+      "link": "https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html",
+      "desc": "A half-second pulse of red light is all it takes to observe how individual cells in the human retina respond. Researchers at ICTER have become the first to distinguish the three types of cone photoreceptors based on their optoretinographic responses, without using adaptive-optics hardware.",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 23:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-anatomy-of-color-i.jpg"
     },
     {
-      "topic": "Geoscience",
-      "source": "Eos",
-      "title": "The Salty Depths of Ice Shelves May Creep a Bit Faster Than We Thought",
-      "link": "https://eos.org/research-spotlights/the-salty-depths-of-ice-shelves-may-creep-a-bit-faster-than-we-thought",
-      "desc": "Deformation experiments on marine ice show it’s slightly softer than ice without impurities.",
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Noise is the hidden ingredient that makes living crystals ripple",
+      "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
+      "desc": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties like the way vibrations and sound waves travel through living matter.",
       "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 13:59 UTC",
-      "image": "https://eos.org/wp-content/uploads/2026/12/amery-ice-shelf-1024x576.jpg"
+      "published_utc": "2026-12-21 22:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-embryo-crysta.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+      "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+      "desc": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be…",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 00:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "link": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "desc": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condensation with the heat stress response.",
+      "date": "Dec 21, 2026",
+      "published_utc": "2026-12-21 21:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-driven-heat.jpg"
     }
   ]
 }
