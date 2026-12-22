@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 00:37 UTC",
+  "updated": "2026-12-22 14:04 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -75,22 +75,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "How a minimal length and the shape of a sample tame the electric force in a flat, two-dimensional world",
+      "link": "https://phys.org/news/2026-12-minimal-length-sample-electric-flat.html",
+      "desc": "How much energy does it take to pull two opposite electric charges apart? In our three-dimensional world, the energy of two point charges has no finite value when they touch, yet charges a little apart can be separated for good at a finite cost, because the force between them weakens in proportion…",
+      "date": "Dec 22, 2026",
+      "published_utc": "2026-12-22 14:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-minimal-length-a-1.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
       "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
       "desc": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be…",
       "date": "Dec 22, 2026",
       "published_utc": "2026-12-22 00:20 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Protein-driven heat response in plants could bolster crop production",
-      "link": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
-      "desc": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condensation with the heat stress response.",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 21:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-driven-heat.jpg"
     }
   ]
 }
