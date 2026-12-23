@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 13:51 UTC",
+  "updated": "2026-12-23 22:58 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -15,82 +15,82 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
-      "link": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
-      "desc": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced computer memory and sensor devices.",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 20:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-magnetic-whirlwin.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
-      "link": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
-      "desc": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 21:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tailoring-diamond-surf.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
-      "link": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
-      "desc": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not…",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 20:50 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/charming-baryons-go-wi.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "How a minimal length and the shape of a sample tame the electric force in a flat, two-dimensional world",
-      "link": "https://phys.org/news/2026-12-minimal-length-sample-electric-flat.html",
-      "desc": "How much energy does it take to pull two opposite electric charges apart? In our three-dimensional world, the energy of two point charges has no finite value when they touch, yet charges a little apart can be separated for good at a finite cost, because the force between them weakens in proportion…",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 14:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-minimal-length-a-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
-      "link": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
-      "desc": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a…",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 23:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-ne-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Simulations identify how drones could help during typhoons",
-      "link": "https://phys.org/news/2026-12-simulations-drones-typhoons.html",
-      "desc": "During a typhoon, unmanned aerial vehicles (UAVs) can potentially be used to conduct necessary services, like delivering emergency supplies and medication or surveying damage, without putting humans in the path of danger.",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 16:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/simulations-identify-h.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "What makes a cat keep purring—math may have the answer",
-      "link": "https://phys.org/news/2026-12-cat-purring-math.html",
-      "desc": "Researchers at the University of Sussex have developed a mathematical model that offers an explanation for why cats purr after you stop stroking them, combining neural and mechanical aspects of how the sound is produced.",
-      "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 21:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cat-grooming.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
-      "link": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
-      "desc": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the…",
+      "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
+      "link": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
+      "desc": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read information stored in spin states,…",
       "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 00:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticles-trigger.jpg"
+      "published_utc": "2026-12-23 19:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-magnetic-spin-on-the.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "link": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+      "desc": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 20:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-unusual.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
+      "link": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
+      "desc": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012.",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 16:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detector-that-misses-a.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+      "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+      "desc": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber.…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair",
+      "link": "https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html",
+      "desc": "Future optical fiber networks must transmit not only classical information in the form of binary bits (1s and 0s) but also quantum information in the form of quantum bits (qubits). In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 14:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/luminescent-letters-on.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
+      "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "desc": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 21:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Tiny quantum device turns hidden shifts in light into visible images",
+      "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
+      "desc": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 16:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-quantum-light-sys.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "A crystal with handedness could enable low-power brain-inspired computing",
+      "link": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html",
+      "desc": "Conventional computers constantly move information between memory and processing units, consuming time and energy. The brain works differently: It learns by strengthening or weakening synapses, the connections between nerve cells. Brain-inspired, or neuromorphic, electronics aim to mimic this…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-with-handedn.jpg"
     }
   ]
 }
