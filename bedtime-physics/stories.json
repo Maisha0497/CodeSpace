@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-22 23:08 UTC",
+  "updated": "2026-12-23 06:02 UTC",
   "fresh_window_hours": 24,
   "stories": [
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Sodium superoxide: A new window into quantum magnetism",
+      "link": "https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html",
+      "desc": "Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamentally from those of conventional materials. Among them, low-dimensional quantum spin systems are particularly intriguing. By restricting magnetic interactions to…",
+      "date": "Dec 23, 2026",
+      "published_utc": "2026-12-23 02:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sodium-superoxide-a-ne.jpg"
+    },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
@@ -21,16 +31,6 @@
       "date": "Dec 22, 2026",
       "published_utc": "2026-12-22 21:10 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tailoring-diamond-surf.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "The anatomy of color: Researchers decode the responses of individual retinal cells",
-      "link": "https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html",
-      "desc": "A half-second pulse of red light is all it takes to observe how individual cells in the human retina respond. Researchers at ICTER have become the first to distinguish the three types of cone photoreceptors based on their optoretinographic responses, without using adaptive-optics hardware.",
-      "date": "Dec 21, 2026",
-      "published_utc": "2026-12-21 23:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-anatomy-of-color-i.jpg"
     },
     {
       "topic": "Physics",
@@ -65,12 +65,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
-      "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
-      "desc": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be…",
+      "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
+      "link": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
+      "desc": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a…",
       "date": "Dec 22, 2026",
-      "published_utc": "2026-12-22 00:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg"
+      "published_utc": "2026-12-22 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-ne-1.jpg"
     },
     {
       "topic": "Physics",
