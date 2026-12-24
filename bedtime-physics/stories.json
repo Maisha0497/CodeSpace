@@ -1,56 +1,16 @@
 {
-  "updated": "2026-12-24 13:55 UTC",
+  "updated": "2026-12-24 22:57 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
-      "link": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
-      "desc": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read information stored in spin states,…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 19:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-magnetic-spin-on-the.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
-      "link": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
-      "desc": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 20:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-unusual.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
-      "link": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
-      "desc": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012.",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 16:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detector-that-misses-a.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
-      "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-      "desc": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber.…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Electron beam generates luminescent letters on a fiber 100 times thinner than a human hair",
-      "link": "https://phys.org/news/2026-12-electron-generates-luminescent-letters-fiber.html",
-      "desc": "Future optical fiber networks must transmit not only classical information in the form of binary bits (1s and 0s) but also quantum information in the form of quantum bits (qubits). In the optical world, a single photon can carry one qubit of information, so enabling networks that can operate…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 14:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/luminescent-letters-on.jpg"
+      "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+      "link": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "desc": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept…",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 17:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg"
     },
     {
       "topic": "Physics",
@@ -65,32 +25,52 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
-      "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-      "desc": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 21:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg"
+      "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+      "link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+      "desc": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this…",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 16:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-59-magnetization-pla.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Tiny quantum device turns hidden shifts in light into visible images",
-      "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
-      "desc": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 16:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-quantum-light-sys.jpg"
+      "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
+      "link": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
+      "desc": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for medicine, nondestructive materials testing and fundamental research—for example,…",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/skoltech-researchers-c.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "A crystal with handedness could enable low-power brain-inspired computing",
-      "link": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html",
-      "desc": "Conventional computers constantly move information between memory and processing units, consuming time and energy. The brain works differently: It learns by strengthening or weakening synapses, the connections between nerve cells. Brain-inspired, or neuromorphic, electronics aim to mimic this…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 15:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-with-handedn.jpg"
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "link": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+      "desc": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 15:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "desc": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 19:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
+      "link": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html",
+      "desc": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge. One way to estimate these pressure…",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 15:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/robotic-swimming-model.jpg"
     }
   ]
 }
