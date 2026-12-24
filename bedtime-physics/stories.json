@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 06:07 UTC",
+  "updated": "2026-12-24 13:55 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -55,6 +55,16 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Gallium oxide detector achieves improved energy resolution",
+      "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+      "desc": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+      "date": "Dec 24, 2026",
+      "published_utc": "2026-12-24 12:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gallium-oxide-detector.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Physicists use light to 'see' an atom, without actually illuminating it",
       "link": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
       "desc": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
@@ -81,16 +91,6 @@
       "date": "Dec 23, 2026",
       "published_utc": "2026-12-23 15:40 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-with-handedn.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-      "link": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-      "desc": "The Coronagraph Instrument on NASA's Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor of more than 10 million. This surpasses the minimum level…",
-      "date": "Dec 23, 2026",
-      "published_utc": "2026-12-23 15:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-roman-coronagrap.jpg"
     }
   ]
 }
