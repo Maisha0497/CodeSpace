@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 06:02 UTC",
+  "updated": "2026-12-25 13:50 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -11,16 +11,6 @@
       "date": "Dec 24, 2026",
       "published_utc": "2026-12-24 17:20 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Gallium oxide detector achieves improved energy resolution",
-      "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
-      "desc": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
-      "date": "Dec 24, 2026",
-      "published_utc": "2026-12-24 12:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gallium-oxide-detector.jpg"
     },
     {
       "topic": "Physics",
@@ -71,6 +61,16 @@
       "date": "Dec 24, 2026",
       "published_utc": "2026-12-24 15:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/robotic-swimming-model.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "link": "https://phys.org/news/2026-12-molecular-properties.html",
+      "desc": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E,…",
+      "date": "Dec 25, 2026",
+      "published_utc": "2026-12-25 12:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg"
     }
   ]
 }
