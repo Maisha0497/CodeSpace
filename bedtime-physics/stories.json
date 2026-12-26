@@ -1,16 +1,5 @@
 {
-  "updated": "2026-12-26 05:55 UTC",
+  "updated": "2026-12-26 13:06 UTC",
   "fresh_window_hours": 24,
-  "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
-      "link": "https://phys.org/news/2026-12-molecular-properties.html",
-      "desc": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E,…",
-      "date": "Dec 25, 2026",
-      "published_utc": "2026-12-25 12:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/which-molecular-proper.jpg"
-    }
-  ]
+  "stories": []
 }
