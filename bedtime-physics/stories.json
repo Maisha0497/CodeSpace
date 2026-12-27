@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 05:47 UTC",
+  "updated": "2026-12-27 13:20 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -11,16 +11,6 @@
       "date": "Dec 26, 2026",
       "published_utc": "2026-12-26 15:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/computer-simulations-c.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "ScienceDaily Quantum",
-      "title": "James Webb spots a monster black hole from the dawn of time",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-      "desc": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes…",
-      "date": "Dec 26, 2026",
-      "published_utc": "2026-12-26 10:08 UTC",
-      "image": ""
     }
   ]
 }
