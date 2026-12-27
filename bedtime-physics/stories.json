@@ -1,16 +1,5 @@
 {
-  "updated": "2026-12-27 13:20 UTC",
+  "updated": "2026-12-27 22:17 UTC",
   "fresh_window_hours": 24,
-  "stories": [
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Computer simulations challenge the idea that the womb is completely dark",
-      "link": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-      "desc": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
-      "date": "Dec 26, 2026",
-      "published_utc": "2026-12-26 15:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/computer-simulations-c.jpg"
-    }
-  ]
+  "stories": []
 }
