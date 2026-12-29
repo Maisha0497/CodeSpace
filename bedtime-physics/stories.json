@@ -1,56 +1,26 @@
 {
-  "updated": "2026-12-29 07:10 UTC",
+  "updated": "2026-12-29 19:58 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
-      "link": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
-      "desc": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 19:10 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-reveal-how-1.jpg"
+      "title": "Layered superconductor withstands extreme magnetic fields",
+      "link": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+      "desc": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle…",
+      "date": "Dec 29, 2026",
+      "published_utc": "2026-12-29 11:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/layered-superconductor.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "link": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
-      "desc": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 19:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/stability-of-liquid-he.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
-      "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
-      "desc": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 11:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-approach-to-prepare.jpg"
-    },
-    {
-      "topic": "Quantum",
-      "source": "ScienceDaily Quantum",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
-      "desc": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 16:53 UTC",
-      "image": ""
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Scientists predict magnetic structure of materials for spintronics",
-      "link": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
-      "desc": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space groups,\" the team proposed a two-step method to efficiently predict spins for…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 15:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-predict-mag.jpg"
+      "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+      "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+      "desc": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the alignment of electron spins within a…",
+      "date": "Dec 29, 2026",
+      "published_utc": "2026-12-29 16:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-impression-of-2.jpg"
     },
     {
       "topic": "Physics",
@@ -65,12 +35,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Researchers propose a new method for detecting quantum coherence",
-      "link": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-      "desc": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 15:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-propose-a-4.jpg"
+      "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
+      "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+      "desc": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the…",
+      "date": "Dec 29, 2026",
+      "published_utc": "2026-12-29 17:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg"
     },
     {
       "topic": "Physics",
@@ -91,6 +61,16 @@
       "date": "Dec 28, 2026",
       "published_utc": "2026-12-28 20:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
+      "title": "Corncob waste can produce valuable industrial chemicals",
+      "link": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
+      "desc": "Corncobs, the hard, woody parts of ears of corn that hold the seeds, are mostly treated as useless garbage. After the kernels are removed, the cob is discarded. Nigeria produces more than 12 million metric tons (13.2 million U.S. tons) of corn each year. For every kilogram (2.2 pounds) of corn,…",
+      "date": "Dec 29, 2026",
+      "published_utc": "2026-12-29 14:20 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-pile-of-corncobs.jpg"
     }
   ]
 }
