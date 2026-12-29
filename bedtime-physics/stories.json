@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 22:29 UTC",
+  "updated": "2026-12-29 07:10 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -75,22 +75,22 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
+      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "desc": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study…",
+      "date": "Dec 28, 2026",
+      "published_utc": "2026-12-28 23:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/construction-of-a-mono.jpg"
+    },
+    {
+      "topic": "Physics",
+      "source": "Phys.org Physics",
       "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
       "link": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
       "desc": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray…",
       "date": "Dec 28, 2026",
       "published_utc": "2026-12-28 20:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
-      "link": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
-      "desc": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 17:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extracting-more-inform-2.jpg"
     }
   ]
 }
