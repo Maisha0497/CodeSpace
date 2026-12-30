@@ -1,46 +1,36 @@
 {
-  "updated": "2026-12-30 06:32 UTC",
+  "updated": "2026-12-30 23:37 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Layered superconductor withstands extreme magnetic fields",
-      "link": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
-      "desc": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle…",
-      "date": "Dec 29, 2026",
-      "published_utc": "2026-12-29 11:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/layered-superconductor.jpg"
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "link": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+      "desc": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+      "date": "Dec 30, 2026",
+      "published_utc": "2026-12-30 17:00 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/dark-matter-1.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
-      "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
-      "desc": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the alignment of electron spins within a…",
-      "date": "Dec 29, 2026",
-      "published_utc": "2026-12-29 16:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-impression-of-2.jpg"
+      "title": "A new family of exotic particles made entirely of charm quarks",
+      "link": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+      "desc": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.",
+      "date": "Dec 30, 2026",
+      "published_utc": "2026-12-30 15:10 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-family-of-exotic.jpg"
     },
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
-      "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
-      "desc": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the…",
-      "date": "Dec 29, 2026",
-      "published_utc": "2026-12-29 17:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Corncob waste can produce valuable industrial chemicals",
-      "link": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
-      "desc": "Corncobs, the hard, woody parts of ears of corn that hold the seeds, are mostly treated as useless garbage. After the kernels are removed, the cob is discarded. Nigeria produces more than 12 million metric tons (13.2 million U.S. tons) of corn each year. For every kilogram (2.2 pounds) of corn,…",
-      "date": "Dec 29, 2026",
-      "published_utc": "2026-12-29 14:20 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-pile-of-corncobs.jpg"
+      "title": "The anatomy of a simple splash of liquid",
+      "link": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "desc": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+      "date": "Dec 30, 2026",
+      "published_utc": "2026-12-30 12:40 UTC",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-anatomy-of-a-simpl-1.jpg"
     }
   ]
 }
