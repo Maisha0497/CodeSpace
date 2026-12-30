@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 19:58 UTC",
+  "updated": "2026-12-30 06:32 UTC",
   "fresh_window_hours": 24,
   "stories": [
     {
@@ -25,42 +25,12 @@
     {
       "topic": "Physics",
       "source": "Phys.org Physics",
-      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-      "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-      "desc": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 21:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
       "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
       "link": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
       "desc": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the…",
       "date": "Dec 29, 2026",
       "published_utc": "2026-12-29 17:00 UTC",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-      "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
-      "desc": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 23:40 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/construction-of-a-mono.jpg"
-    },
-    {
-      "topic": "Physics",
-      "source": "Phys.org Physics",
-      "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
-      "link": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
-      "desc": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray…",
-      "date": "Dec 28, 2026",
-      "published_utc": "2026-12-28 20:00 UTC",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/uncovering-host-guest.jpg"
     },
     {
       "topic": "Physics",
